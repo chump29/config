@@ -135,6 +135,7 @@
     "tzdata",
     "unixepoch",
     "unstub",
+    "urandom",
     "vali",
     "valibot",
     "vaultwarden",
