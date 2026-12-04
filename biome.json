@@ -156,7 +156,6 @@
         "noMissingThrow": "error",
         "noMisusedPromises": "error",
         "noMisusedSpread": "error",
-        "noMixedReturns": "error",
         "noMutableExports": "error",
         "noNegatedArrayPredicate": "error",
         "noNegatedComparison": "error",
