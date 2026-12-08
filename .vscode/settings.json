@@ -1,4 +1,5 @@
 {
+  "better-comments.panelEnabled": false,
   "biome.configurationPath": "./biome.json",
   "biome.lsp.bin": "./node_modules/@biomejs/biome/bin/biome",
   "biome.suggestInstallingGlobally": false,
@@ -18,10 +19,7 @@
   "pylint.cwd": "${workspaceFolder}/backend",
   "python.analysis.autoSearchPaths": false,
   "python.analysis.diagnosticMode": "openFilesOnly",
-  "python.analysis.extraPaths": [
-    "${workspaceFolder}/backend",
-    "${workspaceFolder}/backend/features"
-  ],
+  "python.analysis.extraPaths": ["${workspaceFolder}/backend", "${workspaceFolder}/backend/features"],
   "python.analysis.include": ["${workspaceFolder}/backend/**/*.py"],
   "python.analysis.indexing": false,
   "python.analysis.typeCheckingMode": "standard",
@@ -66,10 +64,10 @@
   },
   "[python]": {
     "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.tabSize": 4,
     "editor.codeActionsOnSave": {
       "source.organizeImports": "explicit"
-    },
-    "editor.tabSize": 4
+    }
   },
   "[sh]": {
     "editor.defaultFormatter": "timonwong.shellcheck"
@@ -77,6 +75,56 @@
   "[toml]": {
     "editor.defaultFormatter": "tamasfe.even-better-toml"
   },
+  "better-comments.tags": [
+    {
+      "backgroundColor": "transparent",
+      "bold": true,
+      "color": "#f04e65",
+      "tag": "!"
+    },
+    {
+      "backgroundColor": "transparent",
+      "bold": true,
+      "color": "#4da1ff",
+      "tag": "?"
+    },
+    {
+      "backgroundColor": "transparent",
+      "color": "#8c8c8c",
+      "tag": "//"
+    },
+    {
+      "backgroundColor": "transparent",
+      "bold": true,
+      "color": "#ff9900",
+      "tag": "todo"
+    },
+    {
+      "backgroundColor": "transparent",
+      "bold": true,
+      "color": "#04b34f",
+      "tag": "*"
+    },
+    {
+      "backgroundColor": "transparent",
+      "bold": true,
+      "color": "#f4f5f7",
+      "tag": "^"
+    },
+    {
+      "backgroundColor": "transparent",
+      "bold": true,
+      "color": "#eab308",
+      "strikethrough": true,
+      "tag": "-"
+    },
+    {
+      "backgroundColor": "transparent",
+      "bold": true,
+      "color": "#e879f9",
+      "tag": ["fix", "fixme"]
+    }
+  ],
   "editor.codeActionsOnSave": {
     "source.fixAll": "explicit",
     "source.formatDocument": "explicit"

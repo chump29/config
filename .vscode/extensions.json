@@ -10,6 +10,7 @@
     "charliermarsh.ruff",
     "csvlinter.csvlinter-vscode",
     "edubasabe.hex-to-oklch",
+    "edwinhuish.better-comments-next",
     "fractalbrew.backticks",
     "gruntfuggly.todo-tree",
     "humao.rest-client",
