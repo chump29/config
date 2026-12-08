@@ -13,7 +13,7 @@
       },
       "devDependencies": {
         "bunup": "^0.16.32",
-        "cve-lite-cli": "^1.45.0",
+        "cve-lite-cli": "^1.47.0",
       },
     },
   },
@@ -353,7 +353,7 @@
 
     "cspell-trie-lib": ["cspell-trie-lib@10.7.0", "https://npm.postfmly.com/cspell-trie-lib/-/cspell-trie-lib-10.7.0.tgz", { "peerDependencies": { "@cspell/cspell-types": "10.7.0" } }, "sha512-I974rjJSZSPAjudNysEQFnD+/xrNwYOMXaQKKYi2PFuQVoFLO51luNZV+WX5x8i/FyoWEoL30BsH0SVVCKBjRA=="],
 
-    "cve-lite-cli": ["cve-lite-cli@1.45.0", "https://npm.postfmly.com/cve-lite-cli/-/cve-lite-cli-1.45.0.tgz", { "dependencies": { "fflate": "^0.8.3", "semver": "^7.8.5", "yaml": "^2.7.1", "yarn-lockfile": "^1.1.0" }, "bin": { "cve-lite": "dist/index.js" } }, "sha512-qkvUWScZxNwajJP6AHaIwl224OQe79CyYF1mMiejGSmF4mjPOBkRBTWzxhjPw3gIP01tLmhrWXDD3vJqr1mwVg=="],
+    "cve-lite-cli": ["cve-lite-cli@1.47.0", "https://npm.postfmly.com/cve-lite-cli/-/cve-lite-cli-1.47.0.tgz", { "dependencies": { "fflate": "^0.8.3", "semver": "^7.8.5", "yaml": "^2.7.1", "yarn-lockfile": "^1.1.0" }, "bin": { "cve-lite": "dist/index.js" } }, "sha512-IuVRTCkTBAFOOQIY/mDuS1kHDBAu0gs0S9U+eukLMwiUwBxiLRanypRTGrv23UPBU2IZL546us5qSBfySTjnLw=="],
 
     "detect-libc": ["detect-libc@2.1.2", "https://npm.postfmly.com/detect-libc/-/detect-libc-2.1.2.tgz", {}, "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="],
 
@@ -365,7 +365,7 @@
 
     "fdir": ["fdir@6.5.0", "https://npm.postfmly.com/fdir/-/fdir-6.5.0.tgz", { "peerDependencies": { "picomatch": "^3 || ^4" }, "optionalPeers": ["picomatch"] }, "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg=="],
 
-    "fflate": ["fflate@0.8.3", "https://npm.postfmly.com/fflate/-/fflate-0.8.3.tgz", {}, "sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA=="],
+    "fflate": ["fflate@0.8.4", "https://npm.postfmly.com/fflate/-/fflate-0.8.4.tgz", {}, "sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ=="],
 
     "flatted": ["flatted@3.6.1", "https://npm.postfmly.com/flatted/-/flatted-3.6.1.tgz", {}, "sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg=="],
 
@@ -429,7 +429,7 @@
 
     "strip-json-comments": ["strip-json-comments@5.1.0", "https://npm.postfmly.com/strip-json-comments/-/strip-json-comments-5.1.0.tgz", {}, "sha512-ErcwpJBYr8EfX/Br7JauOIGXoRE92w0hVtuS9j92UFgbATxA+WRSIZksSUDzEeItfWB/0QCEprTZT55RSINUHQ=="],
 
-    "tinyexec": ["tinyexec@1.5.0", "https://npm.postfmly.com/tinyexec/-/tinyexec-1.5.0.tgz", {}, "sha512-3ceVRkbEofk74zXCqiwhSlbxt62E8qveDnmC7Fn1d9FZ1cIgk1/fcZWzq+vBpWg+GRpQ8jbzDCFS/ZasEbkp6w=="],
+    "tinyexec": ["tinyexec@1.5.1", "https://npm.postfmly.com/tinyexec/-/tinyexec-1.5.1.tgz", {}, "sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw=="],
 
     "tinyglobby": ["tinyglobby@0.2.17", "https://npm.postfmly.com/tinyglobby/-/tinyglobby-0.2.17.tgz", { "dependencies": { "fdir": "^6.5.0", "picomatch": "^4.0.4" } }, "sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g=="],
 

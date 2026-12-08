@@ -18,7 +18,10 @@
   "pylint.cwd": "${workspaceFolder}/backend",
   "python.analysis.autoSearchPaths": false,
   "python.analysis.diagnosticMode": "openFilesOnly",
-  "python.analysis.extraPaths": ["${workspaceFolder}/backend/features"],
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/backend",
+    "${workspaceFolder}/backend/features"
+  ],
   "python.analysis.include": ["${workspaceFolder}/backend/**/*.py"],
   "python.analysis.indexing": false,
   "python.analysis.typeCheckingMode": "standard",

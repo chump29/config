@@ -1,6 +1,6 @@
 {
   "name": "@postfmly/config",
-  "version": "1.6.55",
+  "version": "1.6.56",
   "description": "Configuration files",
   "keywords": [
     "config"
@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "bunup": "^0.16.32",
-    "cve-lite-cli": "^1.45.0"
+    "cve-lite-cli": "^1.47.0"
   },
   "packageManager": "bun@1.4.5",
   "engines": {
