@@ -30,6 +30,7 @@
     "tamasfe.even-better-toml",
     "timonwong.shellcheck",
     "typescriptteam.native-preview",
+    "webpro.vscode-knip",
     "yoavbls.pretty-ts-errors"
   ]
 }
