@@ -29,6 +29,7 @@ ln -sf "$_dir/${_frontend}node_modules/@postfmly/config/.vscode" "$_dir/.vscode"
 if [[ -n $_frontend ]]; then
   yq -i '."biome.configurationPath" = "./frontend/biome.json"' "$_dir/.vscode/settings.json"
   yq -i '."biome.lsp.bin" = "./frontend/node_modules/@biomejs/biome/bin/biome"' "$_dir/.vscode/settings.json"
+  yq -i '."knip.cwd" = "frontend"' "$_dir/.vscode/settings.json"
 fi
 
 if [[ -d $_dir/backend ]]; then
