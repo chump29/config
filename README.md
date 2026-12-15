@@ -50,7 +50,7 @@ bun add --dev @postfmly/config
 - ###### _Run after package update_
 
 ```bash
-bun run link-configs
+bun link-configs
 ```
 
 ---
@@ -89,7 +89,7 @@ bun run link-configs
 ### Linting
 
 ```bash
-bun run lint
+bun lint
 ```
 
 ---
@@ -108,7 +108,7 @@ bun run lint
 ./build.sh
 ```
 
-###### _NOTE: Builds README_
+###### _NOTE: includes linting and building README_
 
 ---
 
@@ -122,7 +122,7 @@ bun run lint
 
 ###### _NOTES:_
 
-- ###### _Includes building/linting package_
+- ###### _Includes building and linting package_
 
 - ###### _Increments `patch` version in `package.json`_
 
