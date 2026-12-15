@@ -1,6 +1,6 @@
 {
   "name": "@postfmly/config",
-  "version": "1.6.61",
+  "version": "1.6.62",
   "description": "Configuration files",
   "keywords": [
     "config"
@@ -21,18 +21,19 @@
     "link-configs": "bin/link-configs"
   },
   "scripts": {
-    "build": "bun run build:clean && bun run --bun bunup",
+    "build": "bun build:clean && bunup",
     "build:clean": "rm -rf dist",
+    "deps": "knip-bun --cache",
     "preinstall": "bunx --bun only-allow bun",
-    "lint": "bun run lint:spell && bun run lint:biome",
-    "lint:biome": "bun run --bun biome check --write --verbose --error-on-warnings",
-    "lint:dist": "bun run --bun lefthook run dist",
-    "lint:spell": "bun run --bun cspell --dot .",
-    "prepare": "bun run --bun lefthook install || :",
-    "prepare:commit": "bun run --bun lefthook run pre-commit",
+    "lint": "bun lint:spell && bun lint:biome",
+    "lint:biome": "biome check --write --verbose --error-on-warnings",
+    "lint:dist": "lefthook run dist",
+    "lint:spell": "bun --bun cspell --dot .",
+    "prepare": "lefthook install || :",
+    "prepare:commit": "lefthook run pre-commit",
     "scan": "bun run scan:audit && bun run scan:cve && bun run scan:dupe",
     "scan:audit": "bun audit --production",
-    "scan:cve": "bun run --bun cve-lite --check-overrides --check-network --check-maintenance --prod-only --only-used",
+    "scan:cve": "bun --bun cve-lite --check-overrides --check-network --check-maintenance --prod-only --only-used",
     "scan:dupe": "bun dedupe --check",
     "updates": "bunx --bun npm-check-updates --dep overrides,prod,dev --cooldown 0 --install never --packageManager bun --peer"
   },
@@ -44,12 +45,14 @@
     "@types/bun": "^1.4.5",
     "@types/node": "^26.6.12",
     "cspell": "^10.7.0",
-    "globals": "^17.15.0"
+    "cve-lite-cli": "^1.48.0",
+    "globals": "^17.15.0",
+    "knip": "^6.56.0",
+    "lcov-total": "^2.1.1",
+    "lefthook": "^2.3.3"
   },
   "devDependencies": {
-    "bunup": "^0.16.32",
-    "cve-lite-cli": "^1.48.0",
-    "lefthook": "^2.3.3"
+    "bunup": "^0.16.32"
   },
   "packageManager": "bun@1.4.5",
   "engines": {

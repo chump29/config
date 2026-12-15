@@ -17,8 +17,11 @@ export default defineConfig({
   dts: false,
   footer: "// ♡ ᓚᘏᗢ ♡",
   minify: true,
-  plugins: [copy(additionalFiles)],
-  onSuccess: (): void => console.info(` 🗐  Copying ${additionalFiles.join(", ")}…`),
+  plugins: [copy(additionalFiles), copy("knip.dist.json").to("knip.json")],
+  onSuccess: (): void => {
+    console.info(` 🗐  Copying ${additionalFiles.join(", ")}…`)
+    console.info(" 🗐  Copying knip.dist.json to knip.json…")
+  },
   unused: {
     ignore: Object.keys(dependencies),
     level: "error"

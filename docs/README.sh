@@ -19,6 +19,16 @@ _cspell=${_cspell:1}
 export _cspell
 echo -e " • cspell: $_cspell"
 
+_knip=$(jq -r '.dependencies.knip // "❓"' ../package.json)
+_knip=${_knip:1}
+export _knip
+echo -e " • knip: $_knip"
+
+_lefthook=$(jq -r '.dependencies.lefthook // "❓"' ../package.json)
+_lefthook=${_lefthook:1}
+export _lefthook
+echo -e " • lefthook: $_lefthook"
+
 echo -e "\n🛠️  Creating README.md..."
 
 envsubst < README.template.md | sed -e 's/__DOLLAR__/$/g' > ../README.md
