@@ -13,8 +13,8 @@
       },
       "devDependencies": {
         "bunup": "^0.16.32",
-        "cve-lite-cli": "^1.47.0",
-        "lefthook": "^2.3.2",
+        "cve-lite-cli": "^1.48.0",
+        "lefthook": "^2.3.3",
       },
     },
   },
@@ -22,13 +22,13 @@
     "undici-types": "8.14.1",
   },
   "packages": {
-    "@babel/helper-string-parser": ["@babel/helper-string-parser@7.29.17", "https://npm.postfmly.com/@babel/helper-string-parser/-/helper-string-parser-7.29.17.tgz", {}, "sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ=="],
+    "@babel/helper-string-parser": ["@babel/helper-string-parser@7.29.20", "https://npm.postfmly.com/@babel/helper-string-parser/-/helper-string-parser-7.29.20.tgz", {}, "sha512-sPRQqeKNPZPktD7DhGmytVyH0Ay2SSAMww5db18ElaHSYjeQAJU6sDteBQSNRK9lJyOMPReVD5AzsFDAE2vhew=="],
 
-    "@babel/helper-validator-identifier": ["@babel/helper-validator-identifier@7.29.17", "https://npm.postfmly.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz", {}, "sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q=="],
+    "@babel/helper-validator-identifier": ["@babel/helper-validator-identifier@7.29.20", "https://npm.postfmly.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz", {}, "sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA=="],
 
-    "@babel/parser": ["@babel/parser@7.29.19", "https://npm.postfmly.com/@babel/parser/-/parser-7.29.19.tgz", { "dependencies": { "@babel/types": "^7.29.18" }, "bin": { "parser": "bin/babel-parser.js" } }, "sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg=="],
+    "@babel/parser": ["@babel/parser@7.29.20", "https://npm.postfmly.com/@babel/parser/-/parser-7.29.20.tgz", { "dependencies": { "@babel/types": "^7.29.20" }, "bin": { "parser": "bin/babel-parser.js" } }, "sha512-hp/uLQa2Si2A8J2gOh0q6rWHuJq3krhqPS9NiTUKj4VNZrnvNd+Dicy+Ot0uJTVKc63XLZnny0Rg9KdUZLvHKQ=="],
 
-    "@babel/types": ["@babel/types@7.29.18", "https://npm.postfmly.com/@babel/types/-/types-7.29.18.tgz", { "dependencies": { "@babel/helper-string-parser": "^7.29.17", "@babel/helper-validator-identifier": "^7.29.17" } }, "sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg=="],
+    "@babel/types": ["@babel/types@7.29.20", "https://npm.postfmly.com/@babel/types/-/types-7.29.20.tgz", { "dependencies": { "@babel/helper-string-parser": "^7.29.20", "@babel/helper-validator-identifier": "^7.29.20" } }, "sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg=="],
 
     "@biomejs/biome": ["@biomejs/biome@2.6.11", "https://npm.postfmly.com/@biomejs/biome/-/biome-2.6.11.tgz", { "optionalDependencies": { "@biomejs/cli-android-arm64": "2.6.11", "@biomejs/cli-android-x64": "2.6.11", "@biomejs/cli-darwin-arm64": "2.6.11", "@biomejs/cli-darwin-x64": "2.6.11", "@biomejs/cli-linux-arm64": "2.6.11", "@biomejs/cli-linux-arm64-musl": "2.6.11", "@biomejs/cli-linux-x64": "2.6.11", "@biomejs/cli-linux-x64-musl": "2.6.11", "@biomejs/cli-win32-arm64": "2.6.11", "@biomejs/cli-win32-x64": "2.6.11" }, "bin": { "biome": "bin/biome" } }, "sha512-wq+B0OXvf8+cCQZmkkxA86PGQnzoDnfi5H3fKGMxVSR01eM9ujMHddkTbxGjt1uiUey/H7R6+7NJo7Z6HMY3uA=="],
 
@@ -72,123 +72,123 @@
 
     "@cspell/cspell-worker": ["@cspell/cspell-worker@10.7.0", "https://npm.postfmly.com/@cspell/cspell-worker/-/cspell-worker-10.7.0.tgz", { "dependencies": { "cspell-lib": "10.7.0" } }, "sha512-cEuwn8r4NbEtkmC9uJlvXWn0sXw2dereWYdybD8z3sHt9npVvR/07tnwgZWBY/tnL1TN892tPqObd2FLdBe7OQ=="],
 
-    "@cspell/dict-ada": ["@cspell/dict-ada@4.1.1", "https://npm.postfmly.com/@cspell/dict-ada/-/dict-ada-4.1.1.tgz", {}, "sha512-E+0YW9RhZod/9Qy2gxfNZiHJjCYFlCdI69br1eviQQWB8yOTJX0JHXLs79kOYhSW0kINPVUdvddEBe6Lu6CjGQ=="],
+    "@cspell/dict-ada": ["@cspell/dict-ada@4.1.2", "https://npm.postfmly.com/@cspell/dict-ada/-/dict-ada-4.1.2.tgz", {}, "sha512-2RT23Ivf1DEgp2EITymZZj4b2rrfbmVKzSqgqrryN8dwz/+JCvIku1v/DFQzMbpYUwufLUEBdu+h6cq005Q6yA=="],
 
-    "@cspell/dict-al": ["@cspell/dict-al@1.1.1", "https://npm.postfmly.com/@cspell/dict-al/-/dict-al-1.1.1.tgz", {}, "sha512-sD8GCaZetgQL4+MaJLXqbzWcRjfKVp8x+px3HuCaaiATAAtvjwUQ5/Iubiqwfd1boIh2Y1/3EgM3TLQ7Q8e0wQ=="],
+    "@cspell/dict-al": ["@cspell/dict-al@1.1.2", "https://npm.postfmly.com/@cspell/dict-al/-/dict-al-1.1.2.tgz", {}, "sha512-kBp4D7LZH33BTZy9qAuHAIKj6I3MknQ00iDOviEsWkYHrtdpRdNgDPgdyuIwHG9lU9h84uG8PmFCw8YPS8hgXw=="],
 
-    "@cspell/dict-aws": ["@cspell/dict-aws@4.0.17", "https://npm.postfmly.com/@cspell/dict-aws/-/dict-aws-4.0.17.tgz", {}, "sha512-ORcblTWcdlGjIbWrgKF+8CNEBQiLVKdUOFoTn0KPNkAYnFcdPP0muT4892h7H4Xafh3j72wqB4/loQ6Nti9E/w=="],
+    "@cspell/dict-aws": ["@cspell/dict-aws@4.0.18", "https://npm.postfmly.com/@cspell/dict-aws/-/dict-aws-4.0.18.tgz", {}, "sha512-WacHPCGPjfwwZ1qmb1rQ5NfBnFNd3mAfHkXk2PVG1BJkDxxYJxgRdF7TMBoHtB99knlWEaGX572LyUOusOE2gQ=="],
 
-    "@cspell/dict-bash": ["@cspell/dict-bash@4.2.3", "https://npm.postfmly.com/@cspell/dict-bash/-/dict-bash-4.2.3.tgz", { "dependencies": { "@cspell/dict-shell": "1.2.0" } }, "sha512-ljUZoKHbDqw5Sx0qpL2qTUlmkmr+vhZH/sCNrNaBZKTbdgiswErSnIF1jRbGmEitJNxHRHWsuZyVgnTGfVO1Yw=="],
+    "@cspell/dict-bash": ["@cspell/dict-bash@4.2.4", "https://npm.postfmly.com/@cspell/dict-bash/-/dict-bash-4.2.4.tgz", { "dependencies": { "@cspell/dict-shell": "1.2.1" } }, "sha512-UTN4C8/e8lafRCjtD7xd6z1CJMqemW3YOByGgGuPUg3OPV3SPzPgNNu3YWHxOnnGovGK5+B5oYeUWn1pGpvq6w=="],
 
-    "@cspell/dict-companies": ["@cspell/dict-companies@3.2.14", "https://npm.postfmly.com/@cspell/dict-companies/-/dict-companies-3.2.14.tgz", {}, "sha512-3EeCXEjd6ocbKNEHsPHViHJrDduJsVo9ixr0EMrzUO6OVCXlLSCLosDUzeANQidu/u6WA1ln63uRJ9fAGAKHzw=="],
+    "@cspell/dict-companies": ["@cspell/dict-companies@3.2.15", "https://npm.postfmly.com/@cspell/dict-companies/-/dict-companies-3.2.15.tgz", {}, "sha512-v6haYDyoK3qDJZ948MdmGeteM3/cXh0F91kW8N++ALoDHa36I8AuS37XNpLFxrgUwR+7zRJIl3EP9CqjIBxwmA=="],
 
-    "@cspell/dict-cpp": ["@cspell/dict-cpp@7.2.1", "https://npm.postfmly.com/@cspell/dict-cpp/-/dict-cpp-7.2.1.tgz", {}, "sha512-3H/WCyYuI59AaCbHcgL3gSQV4oI4yaNZM4EjXJeeoAMKw1tg0+TdXWG+Vpk8vdOJYlbQv59vXA8n2r0oEfdfmA=="],
+    "@cspell/dict-cpp": ["@cspell/dict-cpp@7.2.3", "https://npm.postfmly.com/@cspell/dict-cpp/-/dict-cpp-7.2.3.tgz", {}, "sha512-sz8DATx2jRZBJ+ywZRPuHrYZpTbDs+lnsIsgUKHJHMhtUOvVmX7uRvt3QLyHcfMSyucE5PETO3QKz9ZZPlRIVQ=="],
 
-    "@cspell/dict-cryptocurrencies": ["@cspell/dict-cryptocurrencies@5.0.5", "https://npm.postfmly.com/@cspell/dict-cryptocurrencies/-/dict-cryptocurrencies-5.0.5.tgz", {}, "sha512-R68hYYF/rtlE6T/dsObStzN5QZw+0aQBinAXuWCVqwdS7YZo0X33vGMfChkHaiCo3Z2+bkegqHlqxZF4TD3rUA=="],
+    "@cspell/dict-cryptocurrencies": ["@cspell/dict-cryptocurrencies@5.0.6", "https://npm.postfmly.com/@cspell/dict-cryptocurrencies/-/dict-cryptocurrencies-5.0.6.tgz", {}, "sha512-Kb8l7hl/RwXwl5Cm+Jlt7VgKDAoj7t7HHP/WKBU5yFIpIg60+kyDEw3ENfTQLxHzbzqLMElL2cdDvYh1Q2eiKA=="],
 
-    "@cspell/dict-csharp": ["@cspell/dict-csharp@4.0.8", "https://npm.postfmly.com/@cspell/dict-csharp/-/dict-csharp-4.0.8.tgz", {}, "sha512-qmk45pKFHSxckl5mSlbHxmDitSsGMlk/XzFgt7emeTJWLNSTUK//MbYAkBNRtfzB4uD7pAFiKgpKgtJrTMRnrQ=="],
+    "@cspell/dict-csharp": ["@cspell/dict-csharp@4.0.9", "https://npm.postfmly.com/@cspell/dict-csharp/-/dict-csharp-4.0.9.tgz", {}, "sha512-YUB0O1zJQwtkwKDOleQ95uaZoIRbToN3mv1n1fOa/kwJ1Zyr1NvFcyeadgh5TGvOBKxinGZWt1Xk9nrSZb2B4w=="],
 
-    "@cspell/dict-css": ["@cspell/dict-css@4.1.2", "https://npm.postfmly.com/@cspell/dict-css/-/dict-css-4.1.2.tgz", {}, "sha512-+ylGoKdwZ2sVOCOnU2Eq5wDZx+RaVX3HoKyNHGGsFvhSw6IidQ6tH/mAPKBDofViHJoWCPNlklE0lTr6MDG3QA=="],
+    "@cspell/dict-css": ["@cspell/dict-css@4.1.4", "https://npm.postfmly.com/@cspell/dict-css/-/dict-css-4.1.4.tgz", {}, "sha512-loiu2Pi0EVjmKTqutfB6J7QYEjYYYLPiLJ/krjELE+rx8iMdT3qzRoX2TwU2r1qGBcYLhJ2v59Yq8X87kaNzmQ=="],
 
-    "@cspell/dict-dart": ["@cspell/dict-dart@2.3.2", "https://npm.postfmly.com/@cspell/dict-dart/-/dict-dart-2.3.2.tgz", {}, "sha512-sUiLW56t9gfZcu8iR/5EUg+KYyRD83Cjl3yjDEA2ApVuJvK1HhX+vn4e4k4YfjpUQMag8XO2AaRhARE09+/rqw=="],
+    "@cspell/dict-dart": ["@cspell/dict-dart@2.3.3", "https://npm.postfmly.com/@cspell/dict-dart/-/dict-dart-2.3.3.tgz", {}, "sha512-JXQP1m2YUF527v7Prx6OsCyhmyCF1J8AXSTrUe/p54V64VtsnmLdJpKadpMiBSt6ugMwOcv352Ga6wfALSE1rw=="],
 
-    "@cspell/dict-data-science": ["@cspell/dict-data-science@2.0.17", "https://npm.postfmly.com/@cspell/dict-data-science/-/dict-data-science-2.0.17.tgz", {}, "sha512-6KuM1tXc1PROGu2VJjRMIkFI3lf/1c3ReFqbjV148m5w8SwNVej4Jp6nJa2f64xyaR5Z+LSRTr5RvDDJVovP8A=="],
+    "@cspell/dict-data-science": ["@cspell/dict-data-science@2.0.18", "https://npm.postfmly.com/@cspell/dict-data-science/-/dict-data-science-2.0.18.tgz", {}, "sha512-0oXBakdUlfscp16KId9d7YYh5Pz+C9fArgjneLjerKaKqDXuQN8byDfi8t36rMyptdFz11mnmHjKr7RuT054LA=="],
 
-    "@cspell/dict-django": ["@cspell/dict-django@4.1.7", "https://npm.postfmly.com/@cspell/dict-django/-/dict-django-4.1.7.tgz", {}, "sha512-94LIxiF/StBTxDkmBhi1eoOX9D/B7gk6pabBvIZFh0gmREAU6ESqU2Wv/RfGARdueMQMPfOJka+vbtL4yKv0oA=="],
+    "@cspell/dict-django": ["@cspell/dict-django@4.1.8", "https://npm.postfmly.com/@cspell/dict-django/-/dict-django-4.1.8.tgz", {}, "sha512-kHUbQMCREkxZDFvEtqm2BD0jbZ2YiUCwFjDOajSp0tGg0PZXh0KPPE37kxjoAaABRL03vFVhtNb0nUCO+eQ9tg=="],
 
-    "@cspell/dict-docker": ["@cspell/dict-docker@1.1.17", "https://npm.postfmly.com/@cspell/dict-docker/-/dict-docker-1.1.17.tgz", {}, "sha512-OcnVTIpHIYYKhztNTyK8ShAnXTfnqs43hVH6p0py0wlcwRIXe5uj4f12n7zPf2CeBI7JAlPjEsV0Rlf4hbz/xQ=="],
+    "@cspell/dict-docker": ["@cspell/dict-docker@1.1.18", "https://npm.postfmly.com/@cspell/dict-docker/-/dict-docker-1.1.18.tgz", {}, "sha512-o1ol+819+nJzC9qNHr9WUZA40W3dTntjUWgl5pofvvc4JpIs1qfUg8aqcDx2CHR0w1Xg6/+nL1VV0lREz4lzKg=="],
 
-    "@cspell/dict-dotnet": ["@cspell/dict-dotnet@5.0.15", "https://npm.postfmly.com/@cspell/dict-dotnet/-/dict-dotnet-5.0.15.tgz", {}, "sha512-j2MUKPlzMeDy/mnb1EjmtkX8e6VzZdw60Qyf6vPlp7WZhUwwp2LBlKOWx7+hASjP6k4a0nDpmn77G+4upxvbZA=="],
+    "@cspell/dict-dotnet": ["@cspell/dict-dotnet@5.0.17", "https://npm.postfmly.com/@cspell/dict-dotnet/-/dict-dotnet-5.0.17.tgz", {}, "sha512-/uKoy+ufycBsHqdUZJTlguos8RGbl51X4Hwvst2igqQyIal7aJ6RikPxRhGPxGUCMELWXJYmszb6vufuK27c5w=="],
 
-    "@cspell/dict-elixir": ["@cspell/dict-elixir@4.0.8", "https://npm.postfmly.com/@cspell/dict-elixir/-/dict-elixir-4.0.8.tgz", {}, "sha512-CyfphrbMyl4Ms55Vzuj+mNmd693HjBFr9hvU+B2YbFEZprE5AG+EXLYTMRWrXbpds4AuZcvN3deM2XVB80BN/Q=="],
+    "@cspell/dict-elixir": ["@cspell/dict-elixir@4.0.9", "https://npm.postfmly.com/@cspell/dict-elixir/-/dict-elixir-4.0.9.tgz", {}, "sha512-ccORmMaZUpN2tGAWgURJqerIsvA+aOzTX6dmRSsEzBrcGDQ5U4v8gYaman1gP1b87OzG9skPKbVFHyYJMoAUvw=="],
 
-    "@cspell/dict-en-common-misspellings": ["@cspell/dict-en-common-misspellings@2.2.7", "https://npm.postfmly.com/@cspell/dict-en-common-misspellings/-/dict-en-common-misspellings-2.2.7.tgz", {}, "sha512-hZhLJ8QEXNkKXz0GyUXCD0DCp0V7+DtnGNfide0SUWdSNZK8bAWugBc/d2SJYx6jEXnJu6TxGT9KUAdEeYrbQQ=="],
+    "@cspell/dict-en-common-misspellings": ["@cspell/dict-en-common-misspellings@2.2.10", "https://npm.postfmly.com/@cspell/dict-en-common-misspellings/-/dict-en-common-misspellings-2.2.10.tgz", {}, "sha512-fhxKy5tFOOms6TVvwU6CnpIX1nHufIblZApecJzqGzUn/RykABvUeeOnMnQ152drgPGhJoVJuwfvGwAg7VAfQg=="],
 
-    "@cspell/dict-en-gb-mit": ["@cspell/dict-en-gb-mit@3.1.32", "https://npm.postfmly.com/@cspell/dict-en-gb-mit/-/dict-en-gb-mit-3.1.32.tgz", {}, "sha512-bEASyTAzXLowmFWrZIJjeAeCpY9g3jcYDO3tVyFDL/UaAuz0UvCVgOEyg+Ym7bclijqvXmj0xXOD/cW2XWG8iw=="],
+    "@cspell/dict-en-gb-mit": ["@cspell/dict-en-gb-mit@3.1.35", "https://npm.postfmly.com/@cspell/dict-en-gb-mit/-/dict-en-gb-mit-3.1.35.tgz", {}, "sha512-gqlbXOPqdTMbJD6ldII9pvvf+ZLAq2as2+G1seudyc2UaltvZUyNw/mWtxgAGTKpielj1Q+kVfpbxnPTEHygYg=="],
 
-    "@cspell/dict-en_us": ["@cspell/dict-en_us@4.4.43", "https://npm.postfmly.com/@cspell/dict-en_us/-/dict-en_us-4.4.43.tgz", {}, "sha512-RK0zfFXSPi0G/zmV9YgUhS2xw9eTV/8DtQ+ouLIiRZ8ejWRt2zhAonu5di+qmIhzhQ62fg7d3tMz3WwRy82yJA=="],
+    "@cspell/dict-en_us": ["@cspell/dict-en_us@4.4.46", "https://npm.postfmly.com/@cspell/dict-en_us/-/dict-en_us-4.4.46.tgz", {}, "sha512-oXrOpqA/ZOOFmYvziz1X7Rv2qLrHxkGly5gEd9IRcUX53hdfZiHyzoLtCTgQJLWR5X0rQma1r752XBiwLszXEA=="],
 
-    "@cspell/dict-filetypes": ["@cspell/dict-filetypes@3.0.18", "https://npm.postfmly.com/@cspell/dict-filetypes/-/dict-filetypes-3.0.18.tgz", {}, "sha512-yU7RKD/x1IWmDLzWeiItMwgV+6bUcU/af23uS0+uGiFUbsY1qWV/D4rxlAAO6Z7no3J2z8aZOkYIOvUrJq0Rcw=="],
+    "@cspell/dict-filetypes": ["@cspell/dict-filetypes@3.0.19", "https://npm.postfmly.com/@cspell/dict-filetypes/-/dict-filetypes-3.0.19.tgz", {}, "sha512-ITW7RMCx0iiT0qoE3NsLSRh20E670ISP6CJ8u3lmOqyQvMpKlxygmikXfPKKMd7vub93Qp0iyR87BTZP1OGqAg=="],
 
-    "@cspell/dict-flutter": ["@cspell/dict-flutter@1.1.1", "https://npm.postfmly.com/@cspell/dict-flutter/-/dict-flutter-1.1.1.tgz", {}, "sha512-UlOzRcH2tNbFhZmHJN48Za/2/MEdRHl2BMkCWZBYs+30b91mWvBfzaN4IJQU7dUZtowKayVIF9FzvLZtZokc5A=="],
+    "@cspell/dict-flutter": ["@cspell/dict-flutter@1.1.2", "https://npm.postfmly.com/@cspell/dict-flutter/-/dict-flutter-1.1.2.tgz", {}, "sha512-jdCaH6FTOdk6Rxv1q5EobJJn3ocZTkHzjui1BMlfzNwnh6RPUBGxUREL2xE6h8bW9dL7IVGj0wqcnd4r6Mi+dA=="],
 
-    "@cspell/dict-fonts": ["@cspell/dict-fonts@4.0.6", "https://npm.postfmly.com/@cspell/dict-fonts/-/dict-fonts-4.0.6.tgz", {}, "sha512-aR/0csY01dNb0A1tw/UmN9rKgHruUxsYsvXu6YlSBJFu60s26SKr/k1o4LavpHTQ+lznlYMqAvuxGkE4Flliqw=="],
+    "@cspell/dict-fonts": ["@cspell/dict-fonts@4.0.7", "https://npm.postfmly.com/@cspell/dict-fonts/-/dict-fonts-4.0.7.tgz", {}, "sha512-guvR/J9R86YDksO09tiNOOQNAXFeMug8G/0jM4snsdADyG/Qb3cHE1zP6ETvw4ktUqCsN3LruDDbuhwvABOWEg=="],
 
-    "@cspell/dict-fsharp": ["@cspell/dict-fsharp@1.1.1", "https://npm.postfmly.com/@cspell/dict-fsharp/-/dict-fsharp-1.1.1.tgz", {}, "sha512-imhs0u87wEA4/cYjgzS0tAyaJpwG7vwtC8UyMFbwpmtw+/bgss+osNfyqhYRyS/ehVCWL17Ewx2UPkexjKyaBA=="],
+    "@cspell/dict-fsharp": ["@cspell/dict-fsharp@1.1.2", "https://npm.postfmly.com/@cspell/dict-fsharp/-/dict-fsharp-1.1.2.tgz", {}, "sha512-dTlfaTjsPtOEcKbuN3vJptJGVaCsr6Izh8zh8I62uF59ozwPy/uLapSq8GbOWKkJnLDSoNJj2kZAvtvD0KCjYA=="],
 
-    "@cspell/dict-fullstack": ["@cspell/dict-fullstack@3.2.9", "https://npm.postfmly.com/@cspell/dict-fullstack/-/dict-fullstack-3.2.9.tgz", {}, "sha512-diZX+usW5aZ4/b2T0QM/H/Wl9aNMbdODa1Jq0ReBr/jazmNeWjd+PyqeVgzd1joEaHY+SAnjrf/i9CwKd2ZtWQ=="],
+    "@cspell/dict-fullstack": ["@cspell/dict-fullstack@3.2.11", "https://npm.postfmly.com/@cspell/dict-fullstack/-/dict-fullstack-3.2.11.tgz", {}, "sha512-vL8v7BOFUQdGrQ4OBgvYBZ7qGmOG1KG48SH0828bUodBx2CQ3x8Y5DOObhBZ3256+q/dx70HoUd1FQNBO5tRUA=="],
 
-    "@cspell/dict-gaming-terms": ["@cspell/dict-gaming-terms@1.1.3", "https://npm.postfmly.com/@cspell/dict-gaming-terms/-/dict-gaming-terms-1.1.3.tgz", {}, "sha512-hLGzd/f+KX5B/5YxAXuQi4DYEfu6IKudtNFO/Nima3JLXD+8Xn+d0q6VdaBxkWVhGYlzow9o+dce+S9mNtgpMg=="],
+    "@cspell/dict-gaming-terms": ["@cspell/dict-gaming-terms@1.1.5", "https://npm.postfmly.com/@cspell/dict-gaming-terms/-/dict-gaming-terms-1.1.5.tgz", {}, "sha512-SrS8qr3yiZ9g0XjbssorRnMcQlb0AYhi95NbRZUoPxcx7JjTpaFvUVWpGAFwr838wvO4/xC1vLIPHl51ExIcrA=="],
 
-    "@cspell/dict-git": ["@cspell/dict-git@3.1.1", "https://npm.postfmly.com/@cspell/dict-git/-/dict-git-3.1.1.tgz", {}, "sha512-XvuGVYj9YEu4EzntqyhH8XlTRyy57C6j8oxkIbUQfR2UYzxZGAP77XHl7qY7eC/40r/haDwnBaccyFR6BRmUCg=="],
+    "@cspell/dict-git": ["@cspell/dict-git@3.1.4", "https://npm.postfmly.com/@cspell/dict-git/-/dict-git-3.1.4.tgz", {}, "sha512-8OXOm+9MufCUrn06fkOiU7d8UakmJKD47NfZtsT05PpEZDdKfF409efOtzUJVVnAJhACOWdC1yPcTyFkoebOVA=="],
 
-    "@cspell/dict-golang": ["@cspell/dict-golang@6.0.30", "https://npm.postfmly.com/@cspell/dict-golang/-/dict-golang-6.0.30.tgz", {}, "sha512-GSRjlql6o/exczHcPF7y7Xo5J4uH9q4Ct5MGnzEqAufQrctk48CC9S/4N94f/Hq+fr25RhiFfqMrsv+sxLZ7pA=="],
+    "@cspell/dict-golang": ["@cspell/dict-golang@6.0.31", "https://npm.postfmly.com/@cspell/dict-golang/-/dict-golang-6.0.31.tgz", {}, "sha512-5HKTXrJX8hq+UIosubeYL3kXhyZ0wJvYLNLcBYO+UAePg9fbtIIe9GSux55vJfA2MtN1kYK3j2dNdo2GXwR79Q=="],
 
-    "@cspell/dict-google": ["@cspell/dict-google@1.0.9", "https://npm.postfmly.com/@cspell/dict-google/-/dict-google-1.0.9.tgz", {}, "sha512-biL65POqialY0i4g6crj7pR6JnBkbsPovB2WDYkj3H4TuC/QXv7Pu5pdPxeUJA6TSCHI7T5twsO4VSVyRxD9CA=="],
+    "@cspell/dict-google": ["@cspell/dict-google@1.0.10", "https://npm.postfmly.com/@cspell/dict-google/-/dict-google-1.0.10.tgz", {}, "sha512-5viwsFPqMxPzhISqS/HoNMTbMs9/sUFG8eP2ye+zcP30unO8KFnTADjbXgoZVx0bigpQRbbbTBrkJQoJdoklBg=="],
 
-    "@cspell/dict-haskell": ["@cspell/dict-haskell@4.0.6", "https://npm.postfmly.com/@cspell/dict-haskell/-/dict-haskell-4.0.6.tgz", {}, "sha512-ib8SA5qgftExpYNjWhpYIgvDsZ/0wvKKxSP+kuSkkak520iPvTJumEpIE+qPcmJQo4NzdKMN8nEfaeci4OcFAQ=="],
+    "@cspell/dict-haskell": ["@cspell/dict-haskell@4.0.7", "https://npm.postfmly.com/@cspell/dict-haskell/-/dict-haskell-4.0.7.tgz", {}, "sha512-UvuqGovKeN8nYENfElSTYLuJO4/8uIYojd1mMCWVNEXfsANb+tzVPt7FJ0B3TvNc3/FDCLCGqoO1obhVndAv3w=="],
 
-    "@cspell/dict-html": ["@cspell/dict-html@4.0.16", "https://npm.postfmly.com/@cspell/dict-html/-/dict-html-4.0.16.tgz", {}, "sha512-9B6/Cpb5YVcYgsEAlKudun1yd4ONllYS/ZibKLYea2apPR+l2vQdARnPrP9kTqa7NUNfRKl7m9Fb6k9rjimnow=="],
+    "@cspell/dict-html": ["@cspell/dict-html@4.0.17", "https://npm.postfmly.com/@cspell/dict-html/-/dict-html-4.0.17.tgz", {}, "sha512-qY/4BGy9sDQj2CUwIikAYAS81Xx5YmWeM1jKpSM+5GoyLpL1BPRxlDYvCgdfsR2rohUUNPHoQpRDbEYQD6vOQA=="],
 
-    "@cspell/dict-html-symbol-entities": ["@cspell/dict-html-symbol-entities@4.0.5", "https://npm.postfmly.com/@cspell/dict-html-symbol-entities/-/dict-html-symbol-entities-4.0.5.tgz", {}, "sha512-429alTD4cE0FIwpMucvSN35Ld87HCyuM8mF731KU5Rm4Je2SG6hmVx7nkBsLyrmH3sQukTcr1GaiZsiEg8svPA=="],
+    "@cspell/dict-html-symbol-entities": ["@cspell/dict-html-symbol-entities@4.0.6", "https://npm.postfmly.com/@cspell/dict-html-symbol-entities/-/dict-html-symbol-entities-4.0.6.tgz", {}, "sha512-o/H5VJgxV6Aa3TzPjj/F0NkBTD/2MfFeuqjIiDJe5m+5MaQMCynENvWFKV+cWKmwsr2Z/F/6j0p3pXFY2ez9Ig=="],
 
-    "@cspell/dict-java": ["@cspell/dict-java@5.0.12", "https://npm.postfmly.com/@cspell/dict-java/-/dict-java-5.0.12.tgz", {}, "sha512-qPSNhTcl7LGJ5Qp6VN71H8zqvRQK04S08T67knMq9hTA8U7G1sTKzLmBaDOFhq17vNX/+rT+rbRYp+B5Nwza1A=="],
+    "@cspell/dict-java": ["@cspell/dict-java@5.0.13", "https://npm.postfmly.com/@cspell/dict-java/-/dict-java-5.0.13.tgz", {}, "sha512-yh7HF88Mt2m1YcJMg6FIFnYAI79TBE/8sGQm1zZ412KWnNPLBiAYRNlvWufv4ZRh3cfQFjHtOvC+RNgzYOnhDA=="],
 
-    "@cspell/dict-julia": ["@cspell/dict-julia@1.1.1", "https://npm.postfmly.com/@cspell/dict-julia/-/dict-julia-1.1.1.tgz", {}, "sha512-WylJR9TQ2cgwd5BWEOfdO3zvDB+L7kYFm0I9u0s9jKHWQ6yKmfKeMjU9oXxTBxIufhCXm92SKwwVNAC7gjv+yA=="],
+    "@cspell/dict-julia": ["@cspell/dict-julia@1.1.2", "https://npm.postfmly.com/@cspell/dict-julia/-/dict-julia-1.1.2.tgz", {}, "sha512-JI+cRdLfLr2zAJdaq4czNIV2yIudQKrdNKIW6AmJRzDcb5uYtuaQzWY7QIKrezgWxZnseJDI5fYOkYQfCbMnCA=="],
 
-    "@cspell/dict-k8s": ["@cspell/dict-k8s@1.0.13", "https://npm.postfmly.com/@cspell/dict-k8s/-/dict-k8s-1.0.13.tgz", {}, "sha512-ELGkS13k7K/NEfVimBSrxVTfqXvOF/Kvxj4I62YxRm8bvHbfoXgrGaOx28lPiNRz+dmu+yYtvuXbnURKtYbC6g=="],
+    "@cspell/dict-k8s": ["@cspell/dict-k8s@1.0.14", "https://npm.postfmly.com/@cspell/dict-k8s/-/dict-k8s-1.0.14.tgz", {}, "sha512-aWRGwVaiZ7N5dPPQj8zb3HaPw4pZAQvmet+Ey0bmz+p8q0xxRZ7uYZ+i+3RS+bbg3JK3fP6Ba0KTiRnDmxlcdA=="],
 
-    "@cspell/dict-kotlin": ["@cspell/dict-kotlin@1.1.1", "https://npm.postfmly.com/@cspell/dict-kotlin/-/dict-kotlin-1.1.1.tgz", {}, "sha512-J3NzzfgmxRvEeOe3qUXnSJQCd38i/dpF9/t3quuWh6gXM+krsAXP75dY1CzDmS8mrJAlBdVBeAW5eAZTD8g86Q=="],
+    "@cspell/dict-kotlin": ["@cspell/dict-kotlin@1.1.2", "https://npm.postfmly.com/@cspell/dict-kotlin/-/dict-kotlin-1.1.2.tgz", {}, "sha512-q+EBSiR6QDRKm+s5yzLiTV2Dc94cr/bI4naI1rj+iEeCn4HMc7K0+oDOLSbYGb+xOtzbrADtahL5eLzSRV6V9A=="],
 
-    "@cspell/dict-latex": ["@cspell/dict-latex@5.1.0", "https://npm.postfmly.com/@cspell/dict-latex/-/dict-latex-5.1.0.tgz", {}, "sha512-qxT4guhysyBt0gzoliXYEBYinkAdEtR2M7goRaUH0a7ltCsoqqAeEV8aXYRIdZGcV77gYSobvu3jJL038tlPAw=="],
+    "@cspell/dict-latex": ["@cspell/dict-latex@5.1.1", "https://npm.postfmly.com/@cspell/dict-latex/-/dict-latex-5.1.1.tgz", {}, "sha512-DZ3dz4vKRAp+QnbFHpa2R0gd8B4BKC+VV+xhOoXy5+YKUMCFUujmg7JV2U/255k7ZPrJZKsgMZT2X5gI61YBVg=="],
 
-    "@cspell/dict-lorem-ipsum": ["@cspell/dict-lorem-ipsum@4.0.5", "https://npm.postfmly.com/@cspell/dict-lorem-ipsum/-/dict-lorem-ipsum-4.0.5.tgz", {}, "sha512-9a4TJYRcPWPBKkQAJ/whCu4uCAEgv/O2xAaZEI0n4y1/l18Yyx8pBKoIX5QuVXjjmKEkK7hi5SxyIsH7pFEK9Q=="],
+    "@cspell/dict-lorem-ipsum": ["@cspell/dict-lorem-ipsum@4.0.6", "https://npm.postfmly.com/@cspell/dict-lorem-ipsum/-/dict-lorem-ipsum-4.0.6.tgz", {}, "sha512-lUjEoGP4cZTL/ZYcXV5lbN66d1xOWYaP13OlTHowQZCbGoehIsaKvGvEvXtaMTpvHFHV3dindVscF0NZWNARUg=="],
 
-    "@cspell/dict-lua": ["@cspell/dict-lua@4.0.8", "https://npm.postfmly.com/@cspell/dict-lua/-/dict-lua-4.0.8.tgz", {}, "sha512-N4PkgNDMu9JVsRu7JBS/3E/dvfItRgk9w5ga2dKq+JupP2Y3lojNaAVFhXISh4Y0a6qXDn2clA6nvnavQ/jjLA=="],
+    "@cspell/dict-lua": ["@cspell/dict-lua@4.0.9", "https://npm.postfmly.com/@cspell/dict-lua/-/dict-lua-4.0.9.tgz", {}, "sha512-DfZiK3cApR9hh2agBOfqGXrm7TVtnbCB2NXgSs/K9kLUKNMPFaI7hRYwlk6sD4KTIZcXqtCPpiJgFk6SyLRDEQ=="],
 
-    "@cspell/dict-makefile": ["@cspell/dict-makefile@1.0.5", "https://npm.postfmly.com/@cspell/dict-makefile/-/dict-makefile-1.0.5.tgz", {}, "sha512-4vrVt7bGiK8Rx98tfRbYo42Xo2IstJkAF4tLLDMNQLkQ86msDlYSKG1ZCk8Abg+EdNcFAjNhXIiNO+w4KflGAQ=="],
+    "@cspell/dict-makefile": ["@cspell/dict-makefile@1.0.6", "https://npm.postfmly.com/@cspell/dict-makefile/-/dict-makefile-1.0.6.tgz", {}, "sha512-ckCKxHAPNVRUO93POgtrh4V3g5+AdTVFBy9c9aUKpBFh6GiTtcj9Ppmuphlkry8Tb+OcbqoW+6bsU9E9cqpFpw=="],
 
-    "@cspell/dict-markdown": ["@cspell/dict-markdown@2.0.18", "https://npm.postfmly.com/@cspell/dict-markdown/-/dict-markdown-2.0.18.tgz", { "peerDependencies": { "@cspell/dict-css": "^4.1.2", "@cspell/dict-html": "^4.0.16", "@cspell/dict-html-symbol-entities": "^4.0.5", "@cspell/dict-typescript": "^3.2.3" } }, "sha512-KLRSwVrwKDz4n7bl2XQjzvaBZbGgx5QKkP5Ok1b24xaO3TpXsLhAbAn1mItvFlI2tF6Rkt83iYjQcYppywuf5Q=="],
+    "@cspell/dict-markdown": ["@cspell/dict-markdown@2.0.21", "https://npm.postfmly.com/@cspell/dict-markdown/-/dict-markdown-2.0.21.tgz", { "peerDependencies": { "@cspell/dict-css": "^4.1.4", "@cspell/dict-html": "^4.0.17", "@cspell/dict-html-symbol-entities": "^4.0.6", "@cspell/dict-typescript": "^3.2.4" } }, "sha512-D7CrU9EGHH5MKN+iWgYSswZRvT8ARwwG+OuplA4ExJzxPSIH14+o7HsFn+DWWgbGSEtF8wsgDv7MJZZtCtkI6Q=="],
 
-    "@cspell/dict-monkeyc": ["@cspell/dict-monkeyc@1.1.2", "https://npm.postfmly.com/@cspell/dict-monkeyc/-/dict-monkeyc-1.1.2.tgz", {}, "sha512-4VzwdSUVqyUVmAKAzMkVwVa7AkvSi1l1OHdQr58MWq4VR4NQDO8sVQSibd2PMxruXTkxJt9UwVQVHgaaVTiV1Q=="],
+    "@cspell/dict-monkeyc": ["@cspell/dict-monkeyc@1.1.3", "https://npm.postfmly.com/@cspell/dict-monkeyc/-/dict-monkeyc-1.1.3.tgz", {}, "sha512-yHsAEtgJaei+v9Blpu3yIHccM8qcIYh4glNfiX/bEiipOZv02ibstY0qyWg3Yww7J+7EjWbpmmVJNBPsxkSY3A=="],
 
-    "@cspell/dict-node": ["@cspell/dict-node@5.0.9", "https://npm.postfmly.com/@cspell/dict-node/-/dict-node-5.0.9.tgz", {}, "sha512-hO+ga+uYZ/WA4OtiMEyKt5rDUlUyu3nXMf8KVEeqq2msYvAPdldKBGH7lGONg6R/rPhv53Rb+0Y1SLdoK1+7wQ=="],
+    "@cspell/dict-node": ["@cspell/dict-node@5.0.10", "https://npm.postfmly.com/@cspell/dict-node/-/dict-node-5.0.10.tgz", {}, "sha512-8PJqftH3RDgdt5oyBPJehX4GuS+gP/t1Jyul3tIX+Qohdww+e26Q6nr8Pq/FDWUujujh+as2jWe71X6QLDp2cw=="],
 
-    "@cspell/dict-npm": ["@cspell/dict-npm@5.2.59", "https://npm.postfmly.com/@cspell/dict-npm/-/dict-npm-5.2.59.tgz", {}, "sha512-TLh621VXkMAz8Ol24Eo/D+TaPD1R03kQhoAOBhbqaqFDmKRTf0akkSw9Jok07tc1ANUsiIXCdXJoREDwwfbbSQ=="],
+    "@cspell/dict-npm": ["@cspell/dict-npm@5.2.62", "https://npm.postfmly.com/@cspell/dict-npm/-/dict-npm-5.2.62.tgz", {}, "sha512-1G6duP9BrsB9nlIyfLc5ziCa1jf0+Ijzu+pfIyAzxR0ukyDgDkMhKVOpd8C9TVm6HiChokakgVzN7Qd49z0L0A=="],
 
-    "@cspell/dict-php": ["@cspell/dict-php@4.1.3", "https://npm.postfmly.com/@cspell/dict-php/-/dict-php-4.1.3.tgz", {}, "sha512-41oKzl7rLVrrVZA/Gs0ESnP6KliEX7c+IwaaNmOL3PAoHasFDVEmIFeENIzuDdM12UcHT+MlLkAm3Qw/lS/ERA=="],
+    "@cspell/dict-php": ["@cspell/dict-php@4.1.4", "https://npm.postfmly.com/@cspell/dict-php/-/dict-php-4.1.4.tgz", {}, "sha512-Ru4GJ8cGcqK9D1KPm931zrFdaBqIag1liAs0DgR0DlYWW7Ehb4k0In/mPDEsGYHcBodVfxFjs64GCZKJfSjKtg=="],
 
-    "@cspell/dict-powershell": ["@cspell/dict-powershell@5.0.17", "https://npm.postfmly.com/@cspell/dict-powershell/-/dict-powershell-5.0.17.tgz", {}, "sha512-khOoIdBgKRk2scnr7888pf70yJ1Tr3RGdnYcAN0MJ2vtaNRKoOTCFc13gXUkNDHwEyhMI1h9oz3KsT180F2amw=="],
+    "@cspell/dict-powershell": ["@cspell/dict-powershell@5.0.18", "https://npm.postfmly.com/@cspell/dict-powershell/-/dict-powershell-5.0.18.tgz", {}, "sha512-xkJ64M8Z5kK324greHJOMJZE69xn5aGJTR3Z8zITIWY0elmE2spDcLT2qQPWWTIy9TBZoh6q5fvpcWG5dgBpXQ=="],
 
-    "@cspell/dict-public-licenses": ["@cspell/dict-public-licenses@2.0.17", "https://npm.postfmly.com/@cspell/dict-public-licenses/-/dict-public-licenses-2.0.17.tgz", {}, "sha512-Asdumgg3oZ4ki//b2a+beiVIsNZA5thim4t4v3lTDLY/6a8VAPmTjzC3Y2t0x7ywC/bzAhi1KW/fg8JlwHDgig=="],
+    "@cspell/dict-public-licenses": ["@cspell/dict-public-licenses@2.0.18", "https://npm.postfmly.com/@cspell/dict-public-licenses/-/dict-public-licenses-2.0.18.tgz", {}, "sha512-0ifDexoVbhaQ5pwgU1eXvm+m4RO6dLFWumBUHsEp01+45YNiEYEPkDu7XWuzmAApqz5OhWirNbR0qd6N+KOE6Q=="],
 
-    "@cspell/dict-python": ["@cspell/dict-python@4.5.4", "https://npm.postfmly.com/@cspell/dict-python/-/dict-python-4.5.4.tgz", { "dependencies": { "@cspell/dict-data-science": "^2.0.17" } }, "sha512-OmmvMWHABbftDMgtNMX9Ub4K1/5GpWVVumoJ5hlwZe0HkfUXRT/kV8qxthLdNG9G3Z6rfJ/74Ud2et3GIaqD7A=="],
+    "@cspell/dict-python": ["@cspell/dict-python@4.5.5", "https://npm.postfmly.com/@cspell/dict-python/-/dict-python-4.5.5.tgz", { "dependencies": { "@cspell/dict-data-science": "^2.0.18" } }, "sha512-khgOJ+5WBT+MQnvvSJBfNKJZM2v95BCuMq99skEc6BwChv81I0kD/sZ5HMM7Mmn1UIEvfyypZb2J6HayOeeN7g=="],
 
-    "@cspell/dict-r": ["@cspell/dict-r@2.1.1", "https://npm.postfmly.com/@cspell/dict-r/-/dict-r-2.1.1.tgz", {}, "sha512-71Ka+yKfG4ZHEMEmDxc6+blFkeTTvgKbKAbwiwQAuKl3zpqs1Y0vUtwW2N4b3LgmSPhV3ODVY0y4m5ofqDuKMw=="],
+    "@cspell/dict-r": ["@cspell/dict-r@2.1.2", "https://npm.postfmly.com/@cspell/dict-r/-/dict-r-2.1.2.tgz", {}, "sha512-uKr4aTHP2XOcXtQ7ineN3Y0zKXoAAhJckjnIkCD1xGVjZNrSphEWhsUen3H+oFuJvYqPHxxu94sDUXfKNX20iQ=="],
 
-    "@cspell/dict-ruby": ["@cspell/dict-ruby@5.1.4", "https://npm.postfmly.com/@cspell/dict-ruby/-/dict-ruby-5.1.4.tgz", {}, "sha512-Slw1dLY/pW5liJ5Fle+MIPphIdleZkIM6STDoXCN7sy298GfbfT34sJTcSZcXzZJVXiCEAvlLp+s1YNr6DuWNg=="],
+    "@cspell/dict-ruby": ["@cspell/dict-ruby@5.1.5", "https://npm.postfmly.com/@cspell/dict-ruby/-/dict-ruby-5.1.5.tgz", {}, "sha512-xsLkJ7JkFM3+YXPWRhsYoPyYpWGzfU4jwzRetzsGhCTQiFGJvvjTHgB1/2rEkgw95eqky/A1K2VYG4HWg1ECaQ=="],
 
-    "@cspell/dict-rust": ["@cspell/dict-rust@4.1.2", "https://npm.postfmly.com/@cspell/dict-rust/-/dict-rust-4.1.2.tgz", {}, "sha512-O1FHrumYcO+HZti3dHfBPUdnDFkI+nbYK3pxYmiM1sr+G0ebOd6qchmswS0Wsc6ZdEVNiPYJY/gZQR6jfW3uOg=="],
+    "@cspell/dict-rust": ["@cspell/dict-rust@4.1.3", "https://npm.postfmly.com/@cspell/dict-rust/-/dict-rust-4.1.3.tgz", {}, "sha512-eb/ZBTHhtj2dwMtA0b0wJ1Jy0stKL3O6TVTZbL26Z0HNiDl2rC6KrJElzVG5wqChJo+7stqxJ2iCjo28QJPs1Q=="],
 
-    "@cspell/dict-scala": ["@cspell/dict-scala@5.0.11", "https://npm.postfmly.com/@cspell/dict-scala/-/dict-scala-5.0.11.tgz", {}, "sha512-+D59847Y61KZ0MBoXJzBMtOXfFhezEb6ShjvJlL7bnryyy6iBwAfozbz7OJAe+KrEpYm+GlVV7Wy4FmJSgxBag=="],
+    "@cspell/dict-scala": ["@cspell/dict-scala@5.0.12", "https://npm.postfmly.com/@cspell/dict-scala/-/dict-scala-5.0.12.tgz", {}, "sha512-z68a157oC6M/1TtQXqyRXliKQ1qOEdeLbtJKX+scCXZj9AXvRcT9ixBmxpGGbwk2+O9vlJy3Hu2gNPx04pWMKQ=="],
 
-    "@cspell/dict-shell": ["@cspell/dict-shell@1.2.0", "https://npm.postfmly.com/@cspell/dict-shell/-/dict-shell-1.2.0.tgz", {}, "sha512-PVctvT22lJ49niMiakO8xieY7ELCAzjSqhejWR7bAMb5AZ9F4WDEs+XdGMnoVHWeXq7K5rcepLPmEJb+37zzIw=="],
+    "@cspell/dict-shell": ["@cspell/dict-shell@1.2.1", "https://npm.postfmly.com/@cspell/dict-shell/-/dict-shell-1.2.1.tgz", {}, "sha512-wRHVfbBpGZl3NqmfZiBeP19Hfz3Decf7QMguBxD53+A6hGKChE0C6IJ/0suS43hCs/qaJ3leVdoxpjqhVxjz7Q=="],
 
-    "@cspell/dict-software-terms": ["@cspell/dict-software-terms@5.4.11", "https://npm.postfmly.com/@cspell/dict-software-terms/-/dict-software-terms-5.4.11.tgz", {}, "sha512-gWQypOjzpMqyhnExsLRjhjaD2xkgUNNacOxdUGM+o/jhHv0NWO3axv+dWZKSQOEfffOHbj+O+wVlLyCxHhu9mQ=="],
+    "@cspell/dict-software-terms": ["@cspell/dict-software-terms@5.4.16", "https://npm.postfmly.com/@cspell/dict-software-terms/-/dict-software-terms-5.4.16.tgz", {}, "sha512-SvD4j6rmSG7NNQB4ZL/sooDmTkLl5+mGGFLPBUuhJ+krI7H+Bj5EqKT00iJCyPptbIcbulvBHuGJZpwnlwhpHg=="],
 
-    "@cspell/dict-sql": ["@cspell/dict-sql@2.2.1", "https://npm.postfmly.com/@cspell/dict-sql/-/dict-sql-2.2.1.tgz", {}, "sha512-qDHF8MpAYCf4pWU8NKbnVGzkoxMNrFqBHyG/dgrlic5EQiKANCLELYtGlX5auIMDLmTf1inA0eNtv74tyRJ/vg=="],
+    "@cspell/dict-sql": ["@cspell/dict-sql@2.2.2", "https://npm.postfmly.com/@cspell/dict-sql/-/dict-sql-2.2.2.tgz", {}, "sha512-ghFRARS4PTVTM/a5cvzAVwBhNo31tii+riBD429MxhhFQMiUUUHXIWefQ9F9JsMxBNYqCZ/2fxPsCXQscFe9ag=="],
 
-    "@cspell/dict-svelte": ["@cspell/dict-svelte@1.0.7", "https://npm.postfmly.com/@cspell/dict-svelte/-/dict-svelte-1.0.7.tgz", {}, "sha512-hGZsGqP0WdzKkdpeVLBivRuSNzOTvN036EBmpOwxH+FTY2DuUH7ecW+cSaMwOgmq5JFSdTcbTNFlNC8HN8lhaQ=="],
+    "@cspell/dict-svelte": ["@cspell/dict-svelte@1.0.8", "https://npm.postfmly.com/@cspell/dict-svelte/-/dict-svelte-1.0.8.tgz", {}, "sha512-EA1K04Wn1TpUIGOtWOx9osEKxAZGM7Nw+gz5tctNFXnCrQ+apXBDNi4s8IWDEKz4WNXr9mKOBfkLtj6jkuwdHA=="],
 
-    "@cspell/dict-swift": ["@cspell/dict-swift@2.0.6", "https://npm.postfmly.com/@cspell/dict-swift/-/dict-swift-2.0.6.tgz", {}, "sha512-PnpNbrIbex2aqU1kMgwEKvCzgbkHtj3dlFLPMqW1vSniop7YxaDTtvTUO4zA++ugYAEL+UK8vYrBwDPTjjvSnA=="],
+    "@cspell/dict-swift": ["@cspell/dict-swift@2.0.7", "https://npm.postfmly.com/@cspell/dict-swift/-/dict-swift-2.0.7.tgz", {}, "sha512-MUuz3z9IaPfx5IzOQAJQ3YwmMtu17knEW6uNXQoOvvUaOS4Qpj541SoWFAhv1+sqZZQEqLxQ/5tHSFs53kHGYA=="],
 
-    "@cspell/dict-terraform": ["@cspell/dict-terraform@1.1.4", "https://npm.postfmly.com/@cspell/dict-terraform/-/dict-terraform-1.1.4.tgz", {}, "sha512-Ere42ilvMFvQA4GlcN0OKlruMPR6EsvaB+iTHzj2xc+NJGRK64V7yApUcWrOrSgTiM/vhWXPIsK3OMfiAiNdmA=="],
+    "@cspell/dict-terraform": ["@cspell/dict-terraform@1.1.5", "https://npm.postfmly.com/@cspell/dict-terraform/-/dict-terraform-1.1.5.tgz", {}, "sha512-oUadKZmV0w9B2cMvww7x1+re+naWSPCLMhH6anD/IQydW6fEHOBJI1ajaONYQ+RJtKSiGxP1oZ01GPfo5hMJMw=="],
 
-    "@cspell/dict-typescript": ["@cspell/dict-typescript@3.2.3", "https://npm.postfmly.com/@cspell/dict-typescript/-/dict-typescript-3.2.3.tgz", {}, "sha512-zXh1wYsNljQZfWWdSPYwQhpwiuW0KPW1dSd8idjMRvSD0aSvWWHoWlrMsmZeRl4qM4QCEAjua8+cjflm41cQBg=="],
+    "@cspell/dict-typescript": ["@cspell/dict-typescript@3.2.4", "https://npm.postfmly.com/@cspell/dict-typescript/-/dict-typescript-3.2.4.tgz", {}, "sha512-UlY+cXwYIeOF0BAloqBefqsg0/m87hg+gJ7w0MFJhAHSSpqqsK3l1RcvqCa651F/9zC4JVipzjcljxGgky8oEQ=="],
 
-    "@cspell/dict-vue": ["@cspell/dict-vue@3.0.5", "https://npm.postfmly.com/@cspell/dict-vue/-/dict-vue-3.0.5.tgz", {}, "sha512-Mqutb8jbM+kIcywuPQCCaK5qQHTdaByoEO2J9LKFy3sqAdiBogNkrplqUK0HyyRFgCfbJUgjz3N85iCMcWH0JA=="],
+    "@cspell/dict-vue": ["@cspell/dict-vue@3.0.6", "https://npm.postfmly.com/@cspell/dict-vue/-/dict-vue-3.0.6.tgz", {}, "sha512-P/7fqxqs0NkCDOS7kFC9QcDZJmmBs39VL1Rrx8lkXGTw4E5KfbczykY9YurmyOQx3bN2CGYI+L75R0dWz38CDg=="],
 
-    "@cspell/dict-zig": ["@cspell/dict-zig@1.0.0", "https://npm.postfmly.com/@cspell/dict-zig/-/dict-zig-1.0.0.tgz", {}, "sha512-XibBIxBlVosU06+M6uHWkFeT0/pW5WajDRYdXG2CgHnq85b0TI/Ks0FuBJykmsgi2CAD3Qtx8UHFEtl/DSFnAQ=="],
+    "@cspell/dict-zig": ["@cspell/dict-zig@1.0.1", "https://npm.postfmly.com/@cspell/dict-zig/-/dict-zig-1.0.1.tgz", {}, "sha512-GYQW5CQzT0lY7eHNRziR1yfThZvPyLJVA+u2OKNo96OWRhqDm2PylnziAoACUN/AYGzUrqdiV/M4Jll9H2/OgA=="],
 
     "@cspell/dynamic-import": ["@cspell/dynamic-import@10.7.0", "https://npm.postfmly.com/@cspell/dynamic-import/-/dynamic-import-10.7.0.tgz", { "dependencies": { "@cspell/url": "10.7.0", "import-meta-resolve": "^4.2.0" } }, "sha512-tRY6GLff3/k0lOCScLnkhzsXuv4FZJLL+8/1See9prblO/+60AAzQEipCceNRqZkopafD7O0up8yYBbDaYtwvQ=="],
 
@@ -354,7 +354,7 @@
 
     "cspell-trie-lib": ["cspell-trie-lib@10.7.0", "https://npm.postfmly.com/cspell-trie-lib/-/cspell-trie-lib-10.7.0.tgz", { "peerDependencies": { "@cspell/cspell-types": "10.7.0" } }, "sha512-I974rjJSZSPAjudNysEQFnD+/xrNwYOMXaQKKYi2PFuQVoFLO51luNZV+WX5x8i/FyoWEoL30BsH0SVVCKBjRA=="],
 
-    "cve-lite-cli": ["cve-lite-cli@1.47.0", "https://npm.postfmly.com/cve-lite-cli/-/cve-lite-cli-1.47.0.tgz", { "dependencies": { "fflate": "^0.8.3", "semver": "^7.8.5", "yaml": "^2.7.1", "yarn-lockfile": "^1.1.0" }, "bin": { "cve-lite": "dist/index.js" } }, "sha512-IuVRTCkTBAFOOQIY/mDuS1kHDBAu0gs0S9U+eukLMwiUwBxiLRanypRTGrv23UPBU2IZL546us5qSBfySTjnLw=="],
+    "cve-lite-cli": ["cve-lite-cli@1.48.0", "https://npm.postfmly.com/cve-lite-cli/-/cve-lite-cli-1.48.0.tgz", { "dependencies": { "fflate": "^0.8.3", "semver": "^7.8.5", "yaml": "^2.7.1", "yarn-lockfile": "^1.1.0" }, "bin": { "cve-lite": "dist/index.js" } }, "sha512-vcV6ySgOJC0QHXUcEtH4eHIseRAVzjF1zFyNL3eBHS/BBMD5edb06wEpw5Q/3lwnK8FR1/EwlhaK/4E5CcgtQA=="],
 
     "detect-libc": ["detect-libc@2.1.2", "https://npm.postfmly.com/detect-libc/-/detect-libc-2.1.2.tgz", {}, "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="],
 
@@ -384,29 +384,29 @@
 
     "is-safe-filename": ["is-safe-filename@0.1.1", "https://npm.postfmly.com/is-safe-filename/-/is-safe-filename-0.1.1.tgz", {}, "sha512-4SrR7AdnY11LHfDKTZY1u6Ga3RuxZdl3YKWWShO5iyuG5h8QS4GD2tOb04peBJ5I7pXbR+CGBNEhTcwK+FzN3g=="],
 
-    "lefthook": ["lefthook@2.3.2", "https://npm.postfmly.com/lefthook/-/lefthook-2.3.2.tgz", { "optionalDependencies": { "lefthook-android-arm64": "2.3.2", "lefthook-darwin-arm64": "2.3.2", "lefthook-darwin-x64": "2.3.2", "lefthook-freebsd-arm64": "2.3.2", "lefthook-freebsd-x64": "2.3.2", "lefthook-linux-arm64": "2.3.2", "lefthook-linux-x64": "2.3.2", "lefthook-openbsd-arm64": "2.3.2", "lefthook-openbsd-x64": "2.3.2", "lefthook-windows-arm64": "2.3.2", "lefthook-windows-x64": "2.3.2" }, "bin": { "lefthook": "bin/index.js" } }, "sha512-AuzHEvry4yfRfEndx8TnDaBjfpj9yB1ebmEuM3OPWs/oxrxbUfchcxHsIJyLedvXqnnPQecTW9JMxKOhnjLq1g=="],
+    "lefthook": ["lefthook@2.3.3", "https://npm.postfmly.com/lefthook/-/lefthook-2.3.3.tgz", { "optionalDependencies": { "lefthook-android-arm64": "2.3.3", "lefthook-darwin-arm64": "2.3.3", "lefthook-darwin-x64": "2.3.3", "lefthook-freebsd-arm64": "2.3.3", "lefthook-freebsd-x64": "2.3.3", "lefthook-linux-arm64": "2.3.3", "lefthook-linux-x64": "2.3.3", "lefthook-openbsd-arm64": "2.3.3", "lefthook-openbsd-x64": "2.3.3", "lefthook-windows-arm64": "2.3.3", "lefthook-windows-x64": "2.3.3" }, "bin": { "lefthook": "bin/index.js" } }, "sha512-nUhgDucuyHyaPsDyVDnRsb5RUBIkP1MobSYUU1dDxwyPFj9vEMXOfX7tgja/1Tf7fk+S19HGQP7G8Qt/aQ0+IQ=="],
 
-    "lefthook-android-arm64": ["lefthook-android-arm64@2.3.2", "https://npm.postfmly.com/lefthook-android-arm64/-/lefthook-android-arm64-2.3.2.tgz", { "os": "android", "cpu": "arm64" }, "sha512-+T3xbchWGBjbyhRbXrrAXDidp7tW1ibp1EU6JXK/vTs02sr+ER747rdPrUxdFP4r+NL+rz4xjRvP4aEOBBjfLg=="],
+    "lefthook-android-arm64": ["lefthook-android-arm64@2.3.3", "https://npm.postfmly.com/lefthook-android-arm64/-/lefthook-android-arm64-2.3.3.tgz", { "os": "android", "cpu": "arm64" }, "sha512-fISK31Qj9Tc1x4CeLMRkCqx3CThKE3VpNyPpv28FxOMl7atVmbJsrCNjAKBRt5TBrSVERzB7Vd3TC2iZcskT1A=="],
 
-    "lefthook-darwin-arm64": ["lefthook-darwin-arm64@2.3.2", "https://npm.postfmly.com/lefthook-darwin-arm64/-/lefthook-darwin-arm64-2.3.2.tgz", { "os": "darwin", "cpu": "arm64" }, "sha512-vyHGkRY3OlLqa1YhvX6nk9VFD/H2cdJhcfJTh+PME2I0IKkq8s9TMBkrPM4qjArjA9LOtilz9Onr2ys6vbzMcg=="],
+    "lefthook-darwin-arm64": ["lefthook-darwin-arm64@2.3.3", "https://npm.postfmly.com/lefthook-darwin-arm64/-/lefthook-darwin-arm64-2.3.3.tgz", { "os": "darwin", "cpu": "arm64" }, "sha512-waCiJ/FXUcpdd/pME1NuvbYiCI1BgUXCzkZ1yaGLfCz3mLFFtyn5nAuvnLc+pxJhhzJyhKkoykicpMGEPY83Wg=="],
 
-    "lefthook-darwin-x64": ["lefthook-darwin-x64@2.3.2", "https://npm.postfmly.com/lefthook-darwin-x64/-/lefthook-darwin-x64-2.3.2.tgz", { "os": "darwin", "cpu": "x64" }, "sha512-UDP6bI7uHsrqfL1ysLjjyZCB0oGUKce1P+mHoB0cZm7+z8jsUZFElEXAfXhE4yuZaTYnNY6Or1sML+pcGziiCQ=="],
+    "lefthook-darwin-x64": ["lefthook-darwin-x64@2.3.3", "https://npm.postfmly.com/lefthook-darwin-x64/-/lefthook-darwin-x64-2.3.3.tgz", { "os": "darwin", "cpu": "x64" }, "sha512-F+/Hgcq8jZsIf8JjUddDLcPxHkczunBozaJ/7mcIiworyCbeMA3mrL4s5lgzwTyHSsfcBG/WHOgqI/DdUcxMwg=="],
 
-    "lefthook-freebsd-arm64": ["lefthook-freebsd-arm64@2.3.2", "https://npm.postfmly.com/lefthook-freebsd-arm64/-/lefthook-freebsd-arm64-2.3.2.tgz", { "os": "freebsd", "cpu": "arm64" }, "sha512-kEAA/cgY4ZMR/6dmb1cyk1tIhL8fKhUhV4k8fqtxyJ/4LAAk91f3wi4bJAl4UnDgvREPQl+H1aiUy2wudgXaJA=="],
+    "lefthook-freebsd-arm64": ["lefthook-freebsd-arm64@2.3.3", "https://npm.postfmly.com/lefthook-freebsd-arm64/-/lefthook-freebsd-arm64-2.3.3.tgz", { "os": "freebsd", "cpu": "arm64" }, "sha512-8X/h29iuyFupCcZJgXZqYoSEjxXqVgMhrYf9siopd9NcIxoUrzhq9ntP4zbDJ69N8uKu3lH2obCgxRpqCAIQmg=="],
 
-    "lefthook-freebsd-x64": ["lefthook-freebsd-x64@2.3.2", "https://npm.postfmly.com/lefthook-freebsd-x64/-/lefthook-freebsd-x64-2.3.2.tgz", { "os": "freebsd", "cpu": "x64" }, "sha512-T7YcRhFR9W99fBzmqpy+8LxVjpvFEm4kDRvKhp5paKHNFO+W1V7gi6mvgFMKTFjeczNrV2/RtN/tv//BsPnUzw=="],
+    "lefthook-freebsd-x64": ["lefthook-freebsd-x64@2.3.3", "https://npm.postfmly.com/lefthook-freebsd-x64/-/lefthook-freebsd-x64-2.3.3.tgz", { "os": "freebsd", "cpu": "x64" }, "sha512-NkNFH3hAv4O+fCn8drJ8djIumuxrnJUYNWnawQ5Sf7WyuEjmC8AyBcGDglql4ZLWf1nwR5wV/9e9X+jRVi/xBQ=="],
 
-    "lefthook-linux-arm64": ["lefthook-linux-arm64@2.3.2", "https://npm.postfmly.com/lefthook-linux-arm64/-/lefthook-linux-arm64-2.3.2.tgz", { "os": "linux", "cpu": "arm64" }, "sha512-JCxi2FsuQJqA5RJdBiVpq54wxahER/UYFedgYM3SmNwsZnQ2W1XHGkfUoTtyO3y95mwIgYECaBp6IXJgWe88HA=="],
+    "lefthook-linux-arm64": ["lefthook-linux-arm64@2.3.3", "https://npm.postfmly.com/lefthook-linux-arm64/-/lefthook-linux-arm64-2.3.3.tgz", { "os": "linux", "cpu": "arm64" }, "sha512-cbHMGFWjCw7zfP1nJVFqIgmZZC2CXY0CpCFV4yINWnZS72m3/TwwMhZm1ieQjNlFgVnyRx19GWd+Z9K9jJ1xdg=="],
 
-    "lefthook-linux-x64": ["lefthook-linux-x64@2.3.2", "https://npm.postfmly.com/lefthook-linux-x64/-/lefthook-linux-x64-2.3.2.tgz", { "os": "linux", "cpu": "x64" }, "sha512-fbXJUTi3RyB2uIcfg4GDssW0f7EmXUMNF6yme5wkhSdAnZdxCUzgfWtV+IHCcILCxpbXa43PH98U78IMttcE+g=="],
+    "lefthook-linux-x64": ["lefthook-linux-x64@2.3.3", "https://npm.postfmly.com/lefthook-linux-x64/-/lefthook-linux-x64-2.3.3.tgz", { "os": "linux", "cpu": "x64" }, "sha512-NsV/laJc5DnxMv3wLcwFn//tWv4kz419zsjQ3F4QGjbUszoORjJ/Z1gG4H1t3UJuj1Ya9ZmIyS7KzPr1t+f2+g=="],
 
-    "lefthook-openbsd-arm64": ["lefthook-openbsd-arm64@2.3.2", "https://npm.postfmly.com/lefthook-openbsd-arm64/-/lefthook-openbsd-arm64-2.3.2.tgz", { "os": "openbsd", "cpu": "arm64" }, "sha512-Y7KQrlYpctKNA0/x/qGw7qZues/EcAB6e3Mpw8jrkB9MYvVoI4i5jBdpZV9QslI272RMswy3Thxs2F1/D2PO0g=="],
+    "lefthook-openbsd-arm64": ["lefthook-openbsd-arm64@2.3.3", "https://npm.postfmly.com/lefthook-openbsd-arm64/-/lefthook-openbsd-arm64-2.3.3.tgz", { "os": "openbsd", "cpu": "arm64" }, "sha512-axtxHVgJG22DUpq/gZpJoUoyTstE/4LBorYgDWhP3Ze/Mm9G/k0zOD2ra1OxXWe3Y7v2Px9xATm/vHrT/ZZxpQ=="],
 
-    "lefthook-openbsd-x64": ["lefthook-openbsd-x64@2.3.2", "https://npm.postfmly.com/lefthook-openbsd-x64/-/lefthook-openbsd-x64-2.3.2.tgz", { "os": "openbsd", "cpu": "x64" }, "sha512-uiUSLXg0ngm7qSdvvgco7s83ypDne1mu+H7fGhIkQWySsSdmAQASyIR+O0wXeMGDXln5BRx4ugN3xvZoQb66lQ=="],
+    "lefthook-openbsd-x64": ["lefthook-openbsd-x64@2.3.3", "https://npm.postfmly.com/lefthook-openbsd-x64/-/lefthook-openbsd-x64-2.3.3.tgz", { "os": "openbsd", "cpu": "x64" }, "sha512-59pYWkoYJySpfBr0wprL4sd8iJVNRtEyfHCgE90CUJuQvHO/m3C9YNCd0rymNt3n/bOh+dDhy9/0bZFjNeLggg=="],
 
-    "lefthook-windows-arm64": ["lefthook-windows-arm64@2.3.2", "https://npm.postfmly.com/lefthook-windows-arm64/-/lefthook-windows-arm64-2.3.2.tgz", { "os": "win32", "cpu": "arm64" }, "sha512-+RuD6z3jEyl0iPbZV3ONGfsQTeRHbH4ppvG6CdrHfgjdqRWjmRr9dsS+QKFDsocPHHGOwEBmGuBIXBXUZjRnHQ=="],
+    "lefthook-windows-arm64": ["lefthook-windows-arm64@2.3.3", "https://npm.postfmly.com/lefthook-windows-arm64/-/lefthook-windows-arm64-2.3.3.tgz", { "os": "win32", "cpu": "arm64" }, "sha512-YDxejwcJkb4jZsE+mW5fYnASS2giGeFsfjlAtedgwofGjSK0ma6xDHf12JxREn2Bfq6+rzTWSxmFyR7BAoo3XQ=="],
 
-    "lefthook-windows-x64": ["lefthook-windows-x64@2.3.2", "https://npm.postfmly.com/lefthook-windows-x64/-/lefthook-windows-x64-2.3.2.tgz", { "os": "win32", "cpu": "x64" }, "sha512-VTZbVUJpUJwjwd62qNkx0ogUkPOGxM7hoptBdfsfKKtgZcgrBe9+GBtfHAPZxe1HkQgiyGgoj7scfizjPRm46Q=="],
+    "lefthook-windows-x64": ["lefthook-windows-x64@2.3.3", "https://npm.postfmly.com/lefthook-windows-x64/-/lefthook-windows-x64-2.3.3.tgz", { "os": "win32", "cpu": "x64" }, "sha512-liIiNioWnIBElfkr3joUBLBB44ctz3udXedGWmgKXeEYBC0MYKuF/Y9UREg7gQvHgZuT0KLk6Xbn/L1yk2uyNQ=="],
 
     "lightningcss": ["lightningcss@1.33.0", "https://npm.postfmly.com/lightningcss/-/lightningcss-1.33.0.tgz", { "dependencies": { "detect-libc": "^2.0.3" }, "optionalDependencies": { "lightningcss-android-arm64": "1.33.0", "lightningcss-darwin-arm64": "1.33.0", "lightningcss-darwin-x64": "1.33.0", "lightningcss-freebsd-x64": "1.33.0", "lightningcss-linux-arm-gnueabihf": "1.33.0", "lightningcss-linux-arm64-gnu": "1.33.0", "lightningcss-linux-arm64-musl": "1.33.0", "lightningcss-linux-x64-gnu": "1.33.0", "lightningcss-linux-x64-musl": "1.33.0", "lightningcss-win32-arm64-msvc": "1.33.0", "lightningcss-win32-x64-msvc": "1.33.0" } }, "sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA=="],
 
