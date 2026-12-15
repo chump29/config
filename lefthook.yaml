@@ -7,7 +7,7 @@ pre-commit:
   parallel: true
   jobs:
     - name: cSpell
-      run: bun run --bun cspell --dot --no-must-find-files {staged_files}
+      run: bun --bun cspell --dot --no-must-find-files {staged_files}
 
     - name: TS
       glob: "**/*.ts"
@@ -17,17 +17,21 @@ pre-commit:
       glob: "**/*.{json,md,ts,yaml}"
       run: ./node_modules/.bin/biome ci --no-errors-on-unmatched --error-on-warnings {staged_files}
 
+    - name: Deps
+      glob: "package.json"
+      run: bun deps
+
     - &scan
       name: Scan
       glob: "{package.json,bun.lock}"
-      run: bun run scan
+      run: bun scan
 
 dist:
   parallel: true
   files: find dist -type f
   jobs:
     - name: cSpell
-      run: bun run --bun cspell --dot --no-must-find-files {files}
+      run: bun --bun cspell --dot --no-must-find-files {files}
 
     - name: JSON/MD
       glob: "dist/**/*.{json,md}"

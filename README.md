@@ -8,7 +8,7 @@
 - Bun _(types only)_
 - CSpell
 - CVE Lite CLI
-- Knip
+- Knip _(no config)_
 - lcov-total
 - Lefthook _(no config)_
 - NodeJS _(globals &amp; types only)_
@@ -68,17 +68,6 @@ bun run link-configs
 }
 ```
 
-#### To import Knip config:
-
-```jsonc
-// knip.json
-
-{
-  "$schema": "https://unpkg.com/knip@6/schema.json",
-  "extends": ["@postfmly/config/knip.json"]
-}
-```
-
 #### To import Typescript config:
 
 ```jsonc
@@ -119,7 +108,7 @@ bun run lint
 ./build.sh
 ```
 
-###### _NOTE: Includes linting and building README_
+###### _NOTE: Builds README_
 
 ---
 
@@ -133,7 +122,7 @@ bun run lint
 
 ###### _NOTES:_
 
-- ###### _Includes building package_
+- ###### _Includes building/linting package_
 
 - ###### _Increments `patch` version in `package.json`_
 

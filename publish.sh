@@ -8,7 +8,7 @@ bun pm version patch --no-git-tag-version
 
 ./build.sh
 
-bun run lint:dist
+bun lint:dist
 
 npm unpublish "$PKG" --force || :
 
