@@ -1,6 +1,5 @@
 {
   "better-comments.panelEnabled": false,
-  "biome.configurationPath": "./biome.json",
   "biome.lsp.bin": "./node_modules/@biomejs/biome/bin/biome",
   "biome.suggestInstallingGlobally": false,
   "coverage-gutters.coverageFileNames": ["lcov.info"],
@@ -166,6 +165,7 @@
     "**/node_modules/**": true
   },
   "json.schemaDownload.trustedDomains": {
+    "https://biomejs.dev/schemas/latest/schema.json": true,
     "https://unpkg.com/knip@6/schema.json": true
   },
   "pylint.args": [

@@ -63,7 +63,7 @@ bun link-configs
 // biome.json
 
 {
-  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "$schema": "https://biomejs.dev/schemas/latest/schema.json",
   "extends": ["@postfmly/config/biome.json"]
 }
 ```
