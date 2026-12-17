@@ -7,7 +7,7 @@ pre-commit:
   parallel: true
   jobs:
     - name: cSpell
-      run: bun --bun cspell --dot --no-must-find-files {staged_files}
+      run: bun cspell --dot --no-must-find-files {staged_files}
 
     - name: TS
       glob: "**/*.ts"
@@ -31,7 +31,7 @@ dist:
   files: find dist -type f
   jobs:
     - name: cSpell
-      run: bun --bun cspell --dot --no-must-find-files {files}
+      run: bun cspell --dot --no-must-find-files {files}
 
     - name: JSON/MD
       glob: "dist/**/*.{json,md}"
