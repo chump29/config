@@ -1,5 +1,5 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "entry": ["bunup.config.ts", "index.ts"],
-  "ignoreDependencies": ["globals", "lcov-total"]
+  "ignoreDependencies": ["better-typescript-lib", "globals", "lcov-total"]
 }

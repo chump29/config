@@ -4,6 +4,7 @@
 
 #### Provides packages, types, and configuration files for:
 
+- [better-typescript-lib](https://github.com/uhyo/better-typescript-lib "better-typescript-lib")
 - Biome
 - Bun _(types only)_
 - CSpell

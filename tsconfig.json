@@ -4,6 +4,7 @@
     "erasableSyntaxOnly": true,
     "jsx": "react-jsx",
     "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "libReplacement": true,
     "module": "esnext",
     "moduleDetection": "force",
     "moduleResolution": "bundler",
