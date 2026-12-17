@@ -283,6 +283,7 @@
         "useSimplifiedBooleanReturn": "error",
         "useSingleTopLevelHeading": "error",
         "useSpyOn": "warn",
+        "useStrictBooleanExpressions": "error",
         "useStringStartsEndsWith": "error",
         "useTopLevelDescribe": "off",
         "useTopLevelHeading": "error",
@@ -393,6 +394,7 @@
       },
       "suspicious": {
         "noConditionalExpect": "error",
+        "noDeprecatedImports": "error",
         "noDuplicatedSpreadProps": "error",
         "noEmptyBlockStatements": "error",
         "noEmptySource": "error",
