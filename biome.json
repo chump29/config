@@ -93,7 +93,13 @@
         "useArrayFind": "error",
         "useLiteralKeys": "off",
         "useMathMinMax": "error",
-        "useRegexpTest": "error"
+        "useRegexpTest": "error",
+        "useMaxParams": {
+          "level": "error",
+          "options": {
+            "max": 3
+          }
+        }
       },
       "correctness": {
         "noComponentHookFactories": "error",
@@ -357,6 +363,7 @@
         "useDestructuring": "error",
         "useDomQuerySelector": "error",
         "useErrorCause": "error",
+        "useExportsLast": "error",
         "useFilenamingConvention": "off",
         "useGlobalThis": "error",
         "useImportsFirst": "error",
