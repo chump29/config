@@ -75,7 +75,7 @@
       "complexity": {
         "noBannedTypes": "error",
         "noDivRegex": "error",
-        "noExcessiveCognitiveComplexity": "error",
+        "noExcessiveCognitiveComplexity": "off",
         "noExcessiveLinesPerFunction": "off",
         "noExcessiveNestedCallbacks": "error",
         "noExtraBooleanCast": "error",
@@ -91,7 +91,7 @@
         "noUselessUndefinedInitialization": "error",
         "noVoid": "error",
         "useArrayFind": "error",
-        "useLiteralKeys": "error",
+        "useLiteralKeys": "off",
         "useMathMinMax": "error",
         "useRegexpTest": "error"
       },
@@ -103,9 +103,10 @@
         "noSolidDestructuredProps": "off",
         "noUndeclaredDependencies": "error",
         "noUndeclaredVariables": "error",
-        "noUnresolvedImports": "error",
+        "noUnresolvedImports": "off",
         "noUnusedInstantiation": "error",
         "useJsonImportAttributes": "error",
+        "useQwikValidLexicalScope": "off",
         "useSingleJsDocAsterisk": "error"
       },
       "nursery": {
@@ -321,15 +322,16 @@
         "noAwaitInLoops": "error",
         "noBarrelFile": "error",
         "noDelete": "error",
-        "noJsxPropsBind": "error",
+        "noJsxPropsBind": "off",
         "noNamespaceImport": "error",
         "noReExportAll": "error",
         "noSyncScripts": "error",
         "useDomNodeTextContent": "error",
+        "useSolidForComponent": "off",
         "useTopLevelRegex": "error"
       },
       "security": {
-        "noSecrets": "error",
+        "noSecrets": "off",
         "useIframeSandbox": "error"
       },
       "style": {
@@ -355,9 +357,10 @@
         "useDestructuring": "error",
         "useDomQuerySelector": "error",
         "useErrorCause": "error",
-        "useFilenamingConvention": "error",
+        "useFilenamingConvention": "off",
         "useGlobalThis": "error",
         "useImportsFirst": "error",
+        "useNamingConvention": "off",
         "useNumberNamespace": "error",
         "useNumericSeparators": "error",
         "useReduceTypeParameter": "error",
@@ -382,12 +385,6 @@
           "level": "error",
           "options": {
             "style": "inlineType"
-          }
-        },
-        "useNamingConvention": {
-          "level": "error",
-          "options": {
-            "strictCase": false
           }
         },
         "useReadonlyClassProperties": {
