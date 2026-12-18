@@ -73,9 +73,9 @@
     "rules": {
       "preset": "all",
       "complexity": {
-        "noBannedTypes": "off",
+        "noBannedTypes": "error",
         "noDivRegex": "error",
-        "noExcessiveCognitiveComplexity": "off",
+        "noExcessiveCognitiveComplexity": "error",
         "noExcessiveLinesPerFunction": "off",
         "noExcessiveNestedCallbacks": "error",
         "noExtraBooleanCast": "error",
@@ -89,8 +89,9 @@
         "noUselessStringConcat": "error",
         "noUselessTypeConstraint": "error",
         "noUselessUndefinedInitialization": "error",
+        "noVoid": "error",
         "useArrayFind": "error",
-        "useLiteralKeys": "off",
+        "useLiteralKeys": "error",
         "useMathMinMax": "error",
         "useRegexpTest": "error"
       },
@@ -100,12 +101,11 @@
         "noNodejsModules": "off",
         "noReactNativeRawText": "off",
         "noSolidDestructuredProps": "off",
-        "noUndeclaredDependencies": "off",
+        "noUndeclaredDependencies": "error",
         "noUndeclaredVariables": "error",
-        "noUnresolvedImports": "off",
+        "noUnresolvedImports": "error",
         "noUnusedInstantiation": "error",
         "useJsonImportAttributes": "error",
-        "useQwikValidLexicalScope": "off",
         "useSingleJsDocAsterisk": "error"
       },
       "nursery": {
@@ -282,7 +282,7 @@
         "useSetSize": "error",
         "useSimplifiedBooleanReturn": "error",
         "useSingleTopLevelHeading": "error",
-        "useSpyOn": "warn",
+        "useSpyOn": "error",
         "useStrictBooleanExpressions": "error",
         "useStringStartsEndsWith": "error",
         "useTopLevelDescribe": "off",
@@ -320,17 +320,16 @@
       "performance": {
         "noAwaitInLoops": "error",
         "noBarrelFile": "error",
-        "noDelete": "off",
-        "noJsxPropsBind": "off",
+        "noDelete": "error",
+        "noJsxPropsBind": "error",
         "noNamespaceImport": "error",
         "noReExportAll": "error",
         "noSyncScripts": "error",
         "useDomNodeTextContent": "error",
-        "useSolidForComponent": "off",
         "useTopLevelRegex": "error"
       },
       "security": {
-        "noSecrets": "off",
+        "noSecrets": "error",
         "useIframeSandbox": "error"
       },
       "style": {
@@ -345,6 +344,7 @@
         "noMagicNumbers": "error",
         "noMultilineString": "error",
         "noNamespace": "error",
+        "noNonNullAssertion": "error",
         "noProcessEnv": "off",
         "noReactNativeLiteralColors": "off",
         "noTernary": "off",
@@ -354,11 +354,10 @@
         "useConsistentMethodSignatures": "error",
         "useDestructuring": "error",
         "useDomQuerySelector": "error",
-        "useErrorCause": "off",
-        "useFilenamingConvention": "off",
+        "useErrorCause": "error",
+        "useFilenamingConvention": "error",
         "useGlobalThis": "error",
         "useImportsFirst": "error",
-        "useNamingConvention": "off",
         "useNumberNamespace": "error",
         "useNumericSeparators": "error",
         "useReduceTypeParameter": "error",
@@ -385,6 +384,12 @@
             "style": "inlineType"
           }
         },
+        "useNamingConvention": {
+          "level": "error",
+          "options": {
+            "strictCase": false
+          }
+        },
         "useReadonlyClassProperties": {
           "level": "error",
           "options": {
@@ -399,6 +404,7 @@
         "noEmptyBlockStatements": "error",
         "noEmptySource": "error",
         "noEqualsToNull": "error",
+        "noExplicitAny": "error",
         "noForIn": "error",
         "noGlobalIsNan": "error",
         "noIdenticalTestTitle": "error",
