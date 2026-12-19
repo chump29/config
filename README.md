@@ -73,13 +73,12 @@ bun link-configs
 ```jsonc
 // tsconfig.json
 
-// React + Vite
+// Bun + React + Vite
 {
   "extends": "@postfmly/config/tsconfig.json",
   "compilerOptions": {
     "jsx": "react-jsx",
-    "lib": ["ESNext", "DOM", "DOM.Iterable"],
-    "types": ["vite/client"]
+    "lib": ["ESNext", "DOM", "DOM.Iterable"]
   }
 }
 
