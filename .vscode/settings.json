@@ -166,6 +166,7 @@
   },
   "json.schemaDownload.trustedDomains": {
     "https://biomejs.dev/schemas/latest/schema.json": true,
+    "https://raw.githubusercontent.com/streetsidesoftware/cspell": true,
     "https://unpkg.com/knip@6/schema.json": true
   },
   "pylint.args": [
