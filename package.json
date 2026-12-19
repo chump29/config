@@ -1,11 +1,15 @@
 {
   "name": "@postfmly/config",
-  "version": "1.6.72",
+  "version": "1.6.73",
   "description": "Configuration files",
   "keywords": [
     "config"
   ],
   "homepage": "https://github.com/chump29/config",
+  "bugs": {
+    "url": "https://github.com/chump29/config/issues",
+    "email": "admin@postfmly.com"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/chump29/config.git"
@@ -25,9 +29,10 @@
     "build:clean": "rm -rf dist",
     "deps": "knip-bun --cache",
     "preinstall": "bunx --bun only-allow bun",
-    "lint": "bun lint:spell && bun lint:biome",
+    "lint": "bun lint:package && bun lint:spell && bun lint:biome",
     "lint:biome": "biome check --write --verbose --error-on-warnings",
     "lint:dist": "lefthook run dist",
+    "lint:package": "bunx --bun package-json-validator-cli --warnings --recommendations",
     "lint:spell": "bun cspell --dot .",
     "prepare": "lefthook install || :",
     "prepare:commit": "lefthook run pre-commit",
