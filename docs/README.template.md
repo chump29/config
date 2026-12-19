@@ -90,7 +90,7 @@ bun link-configs
 ### Linting
 
 ```bash
-bun lint
+bun run lint
 ```
 
 ---
