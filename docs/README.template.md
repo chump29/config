@@ -12,7 +12,6 @@
 - Knip _(no config)_
 - lcov-total
 - Lefthook _(no config)_
-- NodeJS _(globals &amp; types only)_
 - TypeScript _(config only)_
 - Visual Studio Code
   - Extensions
@@ -74,14 +73,19 @@ bun link-configs
 ```jsonc
 // tsconfig.json
 
+// React + Vite
 {
-  "extends": "./node_modules/@postfmly/config/tsconfig.json",
+  "extends": "@postfmly/config/tsconfig.json",
   "compilerOptions": {
-    "types": [
-      "bun", // if using any bun package(s)
-      "node" // if using any node: package(s)
-    ]
+    "jsx": "react-jsx",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"]
   }
+}
+
+// Bun
+{
+  "extends": "@postfmly/config/tsconfig.json"
 }
 ```
 

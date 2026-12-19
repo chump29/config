@@ -7,11 +7,9 @@
       "dependencies": {
         "@biomejs/biome": "^2.6.11",
         "@types/bun": "^1.5.0",
-        "@types/node": "^26.6.12",
         "better-typescript-lib": "^2.12.0",
         "cspell": "^10.7.0",
         "cve-lite-cli": "^1.49.0",
-        "globals": "^17.15.0",
         "knip": "^6.56.2",
         "lcov-total": "^2.1.1",
         "lefthook": "^2.3.3",
@@ -503,8 +501,6 @@
     "get-tsconfig": ["get-tsconfig@4.14.7", "https://npm.postfmly.com/get-tsconfig/-/get-tsconfig-4.14.7.tgz", { "dependencies": { "resolve-pkg-maps": "^1.0.0" } }, "sha512-uT5DTS9DxGH3MRSl+tqgUAeHHOG9eiJQQS6U3fWoP3W2o3qeo8EZTGXVy97+/0RGZTykasxCr2coaVs/vGsujA=="],
 
     "global-directory": ["global-directory@5.0.0", "https://npm.postfmly.com/global-directory/-/global-directory-5.0.0.tgz", { "dependencies": { "ini": "6.0.0" } }, "sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w=="],
-
-    "globals": ["globals@17.15.0", "https://npm.postfmly.com/globals/-/globals-17.15.0.tgz", {}, "sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q=="],
 
     "globster": ["globster@1.0.1", "https://npm.postfmly.com/globster/-/globster-1.0.1.tgz", { "dependencies": { "picomatch": "^4.0.7" } }, "sha512-vQKXkjX2W/gG5tm4ONpQTQe/7kDnij4Zb7M+QD7px80jVo9xZLwep2jz3UuYvY18WrsJkzKPGafp1nvwshe/0w=="],
 
