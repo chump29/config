@@ -93,6 +93,7 @@
         "useArrayFind": "error",
         "useLiteralKeys": "off",
         "useMathMinMax": "error",
+        "useRegexLiterals": "error",
         "useRegexpTest": "error",
         "useMaxParams": {
           "level": "error",
@@ -434,7 +435,7 @@
         "noConsole": {
           "level": "error",
           "options": {
-            "allow": ["dir", "error", "groupCollapsed", "groupEnd", "info", "table"]
+            "allow": ["clear", "dir", "error", "groupCollapsed", "groupEnd", "info", "table"]
           }
         }
       }
