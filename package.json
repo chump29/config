@@ -1,6 +1,6 @@
 {
   "name": "@postfmly/config",
-  "version": "1.6.80",
+  "version": "1.6.81",
   "description": "Configuration files",
   "keywords": [
     "config"
@@ -47,7 +47,7 @@
     "undici-types": "8.14.1"
   },
   "dependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@types/bun": "^1.5.0",
     "better-typescript-lib": "^2.12.0",
     "cspell": "^10.7.0",
