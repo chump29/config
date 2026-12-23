@@ -1,6 +1,6 @@
 {
   "name": "@postfmly/config",
-  "version": "1.6.81",
+  "version": "1.6.83",
   "description": "Configuration files",
   "keywords": [
     "config"
@@ -38,20 +38,16 @@
     "prepare:commit": "lefthook run pre-commit",
     "scan": "bun scan:audit && bun scan:cve && bun scan:dupe",
     "scan:audit": "bun audit --production",
-    "scan:cve": "bun cve-lite --check-overrides --check-network --check-maintenance --prod-only --only-used",
+    "scan:cve": "bun cve-lite --check-overrides --check-network --check-maintenance --prod-only --only-used --fail-on low --fail-on-unknown --incomplete-policy error",
     "scan:dupe": "bun dedupe --check",
-    "updates": "bunx --bun npm-check-updates --dep overrides,prod,dev --cooldown 0 --install never --packageManager bun --peer"
-  },
-  "overrides": {
-    "strip-json-comments": "5.1.0",
-    "undici-types": "8.14.1"
+    "updates": "bunx --bun npm-check-updates --dep prod,dev --cooldown 0 --install never --packageManager bun --peer"
   },
   "dependencies": {
     "@biomejs/biome": "^2.6.12",
     "@types/bun": "^1.5.0",
     "better-typescript-lib": "^2.12.0",
     "cspell": "^10.7.0",
-    "cve-lite-cli": "^1.49.0",
+    "cve-lite-cli": "^1.50.0",
     "knip": "^6.57.0",
     "lcov-total": "^2.1.1",
     "lefthook": "^2.3.3"
