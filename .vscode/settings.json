@@ -123,6 +123,13 @@
       "bold": true,
       "color": "#e879f9",
       "tag": ["fix", "fixme"]
+    },
+    {
+      "backgroundColor": "#13332b",
+      "bold": true,
+      "color": "#d1fae5",
+      "tag": "#(end)?region",
+      "tagMode": "regex"
     }
   ],
   "editor.codeActionsOnSave": {
