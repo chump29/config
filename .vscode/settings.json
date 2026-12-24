@@ -128,7 +128,7 @@
       "backgroundColor": "#13332b",
       "bold": true,
       "color": "#d1fae5",
-      "tag": "#(end)?region",
+      "tag": "#?\\s?(end)?region",
       "tagMode": "regex"
     }
   ],
