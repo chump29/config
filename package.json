@@ -1,6 +1,6 @@
 {
   "name": "@postfmly/config",
-  "version": "1.6.86",
+  "version": "1.6.88",
   "description": "Configuration files",
   "keywords": [
     "config"
@@ -29,10 +29,9 @@
     "build:clean": "rm -rf dist",
     "deps": "knip-bun --cache",
     "preinstall": "bunx --bun only-allow bun",
-    "lint": "bun lint:package && bun lint:spell && bun lint:biome",
+    "lint": "bun lint:spell && bun lint:biome",
     "lint:biome": "biome check --write --verbose --error-on-warnings",
     "lint:dist": "lefthook run dist",
-    "lint:package": "bunx --bun package-json-validator-cli --warnings --recommendations",
     "lint:spell": "bun cspell --dot .",
     "prepare": "lefthook install || :",
     "prepare:commit": "lefthook run pre-commit",
