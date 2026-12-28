@@ -10,7 +10,7 @@
         "better-typescript-lib": "^2.12.0",
         "cspell": "^10.7.0",
         "cve-lite-cli": "^1.50.0",
-        "knip": "^6.58.0",
+        "knip": "^6.59.0",
         "lcov-total": "^2.1.1",
         "lefthook": "^2.3.3",
       },
@@ -510,7 +510,7 @@
 
     "jiti": ["jiti@2.7.0", "https://npm.postfmly.com/jiti/-/jiti-2.7.0.tgz", { "bin": { "jiti": "lib/jiti-cli.mjs" } }, "sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ=="],
 
-    "knip": ["knip@6.58.0", "https://npm.postfmly.com/knip/-/knip-6.58.0.tgz", { "dependencies": { "formatly": "^0.14.0", "get-tsconfig": "4.14.8", "globster": "^1.0.2", "jiti": "^2.7.0", "oxc-parser": "^0.162.0", "oxc-resolver": "11.25.0", "picomatch": "^4.0.7", "smol-toml": "^1.9.1", "strip-json-comments": "5.0.3", "unbash": "^6.0.6", "yaml": "^2.9.1" }, "bin": { "knip": "bin/knip.js", "knip-bun": "bin/knip-bun.js" } }, "sha512-8nsR2coSp3AS4uFclRFVX5DOAS3Fi9SFhPUj3ztW2M+xKzfVP7xXqx9drWlcOFj9hLACQt6rhVtmcjCiiGIHpg=="],
+    "knip": ["knip@6.59.0", "https://npm.postfmly.com/knip/-/knip-6.59.0.tgz", { "dependencies": { "formatly": "^0.14.0", "get-tsconfig": "4.14.8", "globster": "^1.0.2", "jiti": "^2.7.0", "oxc-parser": "^0.162.0", "oxc-resolver": "11.25.0", "picomatch": "^4.0.7", "smol-toml": "^1.9.1", "strip-json-comments": "5.0.3", "unbash": "^6.0.6", "yaml": "^2.9.1" }, "bin": { "knip": "bin/knip.js", "knip-bun": "bin/knip-bun.js" } }, "sha512-go++yOJs8hIFiCAz/XqazSyreUFOhv/daDOVhSqv6eL3P0ZI6iSHqRq7NneMVmuflP3HnZoOlCGoR++1ZzE9qw=="],
 
     "lcov-total": ["lcov-total@2.1.1", "https://npm.postfmly.com/lcov-total/-/lcov-total-2.1.1.tgz", { "bin": { "lcov-total": "bin/cmd.js" } }, "sha512-PHk0K1N4TVAZErw4uxeinmJnJn3OL7k4C1QK+Cjua4pLKZ8hMiB1ABc2p7NgpNMXo37P97F2UobMkt1//aS72Q=="],
 

@@ -81,6 +81,7 @@
         "noExtraBooleanCast": "error",
         "noForEach": "error",
         "noImplicitCoercions": "error",
+        "noImportantStyles": "off",
         "noRedundantDefaultExport": "error",
         "noUnnecessaryTemplateExpression": "error",
         "noUselessCatch": "error",
