@@ -5,7 +5,7 @@ import { dependencies } from "./package.json" with { type: "json" }
 
 const additionalFiles = [
   ".vscode",
-  "bin",
+  "bin/",
   "biome.json",
   "LICENSE",
   "package.json",

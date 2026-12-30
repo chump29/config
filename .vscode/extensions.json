@@ -20,7 +20,6 @@
     "mjmlio.vscode-mjml",
     "ms-azuretools.vscode-containers",
     "ms-python.isort",
-    "ms-python.pylint",
     "ms-vscode.live-server",
     "redhat.vscode-yaml",
     "rodolphebarbanneau.python-docstring-highlighter",

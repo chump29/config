@@ -2,17 +2,17 @@
 
 ### Configuration and utility files for projects
 
-#### Provides packages, types, and configuration files for:
+#### Provides packages, scripts, types, and configuration files for:
 
 - [better-typescript-lib](https://github.com/uhyo/better-typescript-lib "better-typescript-lib")
 - Biome
 - Bun _(types only)_
+- `coverage-total <path/to/lcov.info>`
 - CSpell
 - CVE Lite CLI
 - Knip _(no config)_
-- lcov-total
 - Lefthook _(no config)_
-- TypeScript _(config only)_
+- TypeScript _(config only, base install from Bun)_
 - Visual Studio Code
   - Extensions
   - Settings
@@ -20,8 +20,10 @@
 ---
 
 ![Biome](https://img.shields.io/badge/Biome-2.6.12-informational?style=plastic&logo=biome "Biome") &nbsp;
+![better-typescript-lib](https://img.shields.io/badge/Biome-2.12.0-informational?style=plastic "better-typescript") &nbsp;
 ![Bun](https://img.shields.io/badge/Bun-1.5.0-informational?style=plastic&logo=bun "Bun") &nbsp;
 ![CSpell](https://img.shields.io/badge/CSpell-10.7.0-informational?style=plastic&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAIAAAAiOjnJAAACfklEQVR4nOzVMUpjURxH4ZuZdFNkapvEvSSLEFyGRRBcll22kMJdiE1qQYltykfg+FC+r/4Xv+Jc7vJ8Po+fabfbHQ6HicdP+7F/iAdx4c/cA/idhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFQlgkhEVCWCSERUJYJIRFYrHdbufecKXj8Xg6nSYe367HZhMPAmq+QhLCIiEsEsIiISwSwiIhLBLCIiEsEsIiISwSy/XfuSdc6/VzvE8+Xi3Gf4/oGy2eb+aecK3Ht/HyMfX4/t+4W7V7uOQVkxAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBYJYZEQFglhkRAWCWGREBaJrwAAAP//lQwX4xbXkzUAAAAASUVORK5CYII= "CSpell") &nbsp;
+![CVE Lite](https://img.shields.io/badge/CVE%20Lite-1.51.1-informational?style=plastic "CVE Lite") &nbsp;
 ![Knip](https://img.shields.io/badge/Knip-6.59.0-informational?style=plastic&logo=knip "Knip") &nbsp;
 ![Lefthook](https://img.shields.io/badge/Lefthook-2.3.3-informational?style=plastic&logo=lefthook "Lefthook")
 

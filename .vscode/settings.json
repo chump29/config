@@ -16,7 +16,6 @@
   "js/ts.experimental.useTsgo": true,
   "js/ts.preferences.importModuleSpecifier": "relative",
   "knip.requireConfig": true,
-  "pylint.cwd": "${workspaceFolder}/backend",
   "python.analysis.autoSearchPaths": false,
   "python.analysis.diagnosticMode": "openFilesOnly",
   "python.analysis.extraPaths": ["${workspaceFolder}/backend", "${workspaceFolder}/backend/features"],

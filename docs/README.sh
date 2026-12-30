@@ -14,10 +14,20 @@ _bun=$(bun --version)
 export _bun
 echo -e " • Bun: $_bun"
 
+_better_typescript=$(jq -r '.dependencies["better-typescript-lib"] // "❓"' ../package.json)
+_better_typescript=${_better_typescript:1}
+export _better_typescript
+echo -e " • better-typescript-lib: $_better_typescript"
+
 _cspell=$(jq -r '.dependencies.cspell // "❓"' ../package.json)
 _cspell=${_cspell:1}
 export _cspell
 echo -e " • cspell: $_cspell"
+
+_cve_lite=$(jq -r '.dependencies["cve-lite-cli"] // "❓"' ../package.json)
+_cve_lite=${_cve_lite:1}
+export _cve_lite
+echo -e " • cve-lite-cli: $_cve_lite"
 
 _knip=$(jq -r '.dependencies.knip // "❓"' ../package.json)
 _knip=${_knip:1}
