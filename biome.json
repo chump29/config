@@ -387,6 +387,7 @@
         "useConsistentMethodSignatures": "error",
         "useConsistentObjectDefinitions": "error",
         "useConsistentTypeDefinitions": "error",
+        "useConst": "error",
         "useDestructuring": "error",
         "useDomQuerySelector": "error",
         "useErrorCause": "error",

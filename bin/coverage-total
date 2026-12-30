@@ -2,7 +2,7 @@
 
 import { exit } from "node:process"
 
-const [, , file] = Bun.argv
+const [, , file]: string[] = Bun.argv
 
 const lcovFile = file ? Bun.file(file) : undefined
 
@@ -12,10 +12,9 @@ if (!(lcovFile && (await lcovFile.exists()))) {
   exit(1)
 }
 
-const content = await lcovFile.text()
+const content: string = await lcovFile.text()
 
 let found = 0
-
 let hit = 0
 
 const THREE = 3
@@ -30,4 +29,6 @@ for (const line of content.split(/\r?\n/v)) {
 
 const FACTOR = 100
 
-console.info(found === 0 ? 0 : (hit / found) * FACTOR)
+const coverage = Number(found === 0 ? 0 : (hit / found) * FACTOR).toFixed(2)
+
+console.info(coverage)
